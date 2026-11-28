@@ -1,40 +1,67 @@
 {
-  "updatedAt": "2026-11-28T07:53:34.824716+00:00",
+  "updatedAt": "2026-11-28T20:09:40.967521+00:00",
   "sources": [
-    "GamingOnLinux",
-    "GamesRadar+"
+    "GamesRadar+",
+    "PC Gamer",
+    "GamingOnLinux"
   ],
-  "unavailableSources": [
-    "PC Gamer"
-  ],
+  "unavailableSources": [],
   "articles": [
     {
-      "title": "Star Wars: Knights of the Old Republic put BioWare through \"sympathy crunch,\" says studio veteran",
-      "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-put-bioware-through-sympathy-crunch-as-devs-would-show-up-for-work-just-because-a-bunch-of-other-people-have-to-be-here/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-11-28T00:41:58+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/DQncFmMpsfYA3yjVaSWthN-1920-80.jpg"
+      "title": "Here's every handheld gaming PC deal we could find this Cyber Monday: MSI, Asus and Lenovo lining up to be your next device",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/heres-every-handheld-gaming-pc-deal-we-could-find-this-black-friday-msi-asus-and-lenovo-lining-up-to-be-your-next-device/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-11-28T20:01:33+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/STYsEF4UxQzaWpVp58WZKg-1920-80.jpg"
     },
     {
-      "title": "BioWare told EA Dragon Age Inquisition would be an Xbox launch title, but \"we lied,\" says ex-lead",
-      "url": "https://www.gamesradar.com/games/dragon-age/we-just-lied-ex-dragon-age-lead-says-inquisition-was-supposed-to-be-an-xbox-one-launch-title-even-though-bioware-knew-that-was-never-gonna-happen/",
+      "title": "Fortnite Out of Time event will give everyone a Gold skin that's even rarer than the Pirate Token",
+      "url": "https://www.gamesradar.com/games/fortnite/fortnite-out-of-time-event-will-give-everyone-a-solid-gold-skin-thats-even-rarer-than-the-pirate-token/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-11-27T23:08:40+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/k24TTGgWhJvdQnnvRVUu68-1920-80.jpg"
+      "publishedAt": "2026-11-28T20:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/XKRhmKEHLY8GY8kbAcsSoK-1920-80.jpg"
     },
     {
-      "title": "Bandai joins forces with Square Enix and Capcom, takes out $200,000 in fake Gundams",
-      "url": "https://www.gamesradar.com/games/bandai-joins-forces-with-square-enix-and-capcom-to-crack-down-on-counterfeit-merch-takes-out-usd200-000-in-fake-gundams/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-11-27T23:02:10+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/ijzR29cV7DEYK5Z3tfnBBn-1920-80.jpg"
+      "title": "Top gift ideas for a cutesy gamer in your life: Cat ear gaming headsets on sale for Cyber Monday",
+      "url": "https://www.pcgamer.com/hardware/gaming-headsets/cutesy-gamers-rise-up-there-are-some-seriously-great-black-friday-deals-on-razer-cat-ear-gaming-headsets/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-11-28T19:53:27+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/4aPBsFywyeDFG4vogMiSAC-1920-80.jpg"
     },
     {
-      "title": "The surprising impact of Persona 5 on Cyberpunk 2077, according to a CD Projekt Red veteran",
-      "url": "https://www.gamesradar.com/games/rpg/the-surprising-impact-of-persona-5-on-cyberpunk-2077-according-to-a-cd-projekt-red-veteran/",
+      "title": "The better version of the Sony wireless headset I love is over $150 off right now for Cyber Monday",
+      "url": "https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-11-28T19:52:17+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/YJ5YcLkCVoZME8Rc4ukF9e-1920-80.jpg"
+    },
+    {
+      "title": "My joints are getting stiff from sitting in the office hunting down Cyber Monday deals... what I need is a standing desk. Come join me",
+      "url": "https://www.pcgamer.com/hardware/gaming-desks/my-joints-are-getting-stiff-from-sitting-in-the-office-hunting-down-black-friday-deals-what-i-need-is-a-standing-desk-come-join-me/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-11-28T19:35:48+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/WcEGtm5beK5FYg4HqZKESN-1920-80.jpg"
+    },
+    {
+      "title": "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-took-so-long-partly-because-rockstar-took-months-to-animate-characters-with-their-hands-full-but-darn-it-it-matters/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-11-27T22:08:52+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/JiBPQ6NNcASVNBEWKp6reb-1920-80.jpg"
+      "publishedAt": "2026-11-28T14:50:49+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/DJ5yrctKvkVPiUUuSo36xg-1920-80.jpg"
+    },
+    {
+      "title": "I rescued a hogtied old man from BDSM hell in GTA 6 and all I got was $3,000",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/i-rescued-a-hogtied-old-man-from-bdsm-hell-in-gta-6-and-all-i-got-was-usd3-000/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-11-28T14:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/dgkevvtEtyLxBeaDuR8MXW-1920-80.jpg"
+    },
+    {
+      "title": "BioWare veteran says Mass Effect Andromeda chased procedural planet generation for way too long",
+      "url": "https://www.gamesradar.com/games/mass-effect/former-bioware-lead-says-mass-effect-andromeda-devs-chased-starfield-style-procedural-planet-generation-for-way-too-long/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-11-28T13:17:10+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/taWsJQeFLFmMUfiVYMsgGR-1920-80.jpg"
     },
     {
       "title": "Proton Experimental updated with fixes for Strange Brigade, FBC: Firebreak, Terminator: Dark Fate - Defiance and more",
