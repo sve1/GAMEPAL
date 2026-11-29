@@ -1,12 +1,33 @@
 {
-  "updatedAt": "2026-11-28T20:09:40.967521+00:00",
+  "updatedAt": "2026-11-29T07:32:14.567687+00:00",
   "sources": [
     "GamesRadar+",
-    "PC Gamer",
-    "GamingOnLinux"
+    "GamingOnLinux",
+    "PC Gamer"
   ],
   "unavailableSources": [],
   "articles": [
+    {
+      "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also cance",
+      "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-11-29T03:38:38+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/f9SFoKfPoDBbhCkwzYuZWm-1920-80.jpg"
+    },
+    {
+      "title": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
+      "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-11-29T01:22:19+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/yM6Lf4QfCbZ9Mxw4vf84pG-1920-80.jpg"
+    },
+    {
+      "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-11-28T20:46:21+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/vFb5EmxDHT3kC7agWHpMcL-1920-80.png"
+    },
     {
       "title": "Here's every handheld gaming PC deal we could find this Cyber Monday: MSI, Asus and Lenovo lining up to be your next device",
       "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/heres-every-handheld-gaming-pc-deal-we-could-find-this-black-friday-msi-asus-and-lenovo-lining-up-to-be-your-next-device/",
@@ -20,27 +41,6 @@
       "source": "GamesRadar+",
       "publishedAt": "2026-11-28T20:00:00+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/XKRhmKEHLY8GY8kbAcsSoK-1920-80.jpg"
-    },
-    {
-      "title": "Top gift ideas for a cutesy gamer in your life: Cat ear gaming headsets on sale for Cyber Monday",
-      "url": "https://www.pcgamer.com/hardware/gaming-headsets/cutesy-gamers-rise-up-there-are-some-seriously-great-black-friday-deals-on-razer-cat-ear-gaming-headsets/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-11-28T19:53:27+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/4aPBsFywyeDFG4vogMiSAC-1920-80.jpg"
-    },
-    {
-      "title": "The better version of the Sony wireless headset I love is over $150 off right now for Cyber Monday",
-      "url": "https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-11-28T19:52:17+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/YJ5YcLkCVoZME8Rc4ukF9e-1920-80.jpg"
-    },
-    {
-      "title": "My joints are getting stiff from sitting in the office hunting down Cyber Monday deals... what I need is a standing desk. Come join me",
-      "url": "https://www.pcgamer.com/hardware/gaming-desks/my-joints-are-getting-stiff-from-sitting-in-the-office-hunting-down-black-friday-deals-what-i-need-is-a-standing-desk-come-join-me/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-11-28T19:35:48+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/WcEGtm5beK5FYg4HqZKESN-1920-80.jpg"
     },
     {
       "title": "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full",
