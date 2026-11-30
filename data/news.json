@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:35:44.008417+00:00",
+  "updatedAt": "2026-11-30T08:29:20.691384+00:00",
   "sources": [
     "GamingOnLinux",
     "GamesRadar+",
@@ -8,32 +8,53 @@
   "unavailableSources": [],
   "articles": [
     {
+      "title": "Rebel Talos looks like a bullet heaven to watch for mecha fans",
+      "url": "https://www.gamingonlinux.com/2026/11/rebel-talos-looks-like-a-bullet-heaven-to-watch-for-mecha-fans/",
+      "source": "GamingOnLinux",
+      "publishedAt": "2026-11-30T08:20:52+00:00",
+      "image": null
+    },
+    {
+      "title": "GE-Proton 11-15 out with DXVK v3.2 and numerous bug fixes for Windows games on SteamOS / Linux",
+      "url": "https://www.gamingonlinux.com/2026/11/ge-proton-11-15-out-with-dxvk-v3-2-and-numerous-bug-fixes-for-windows-games-on-steamos-linux/",
+      "source": "GamingOnLinux",
+      "publishedAt": "2026-11-30T07:58:44+00:00",
+      "image": null
+    },
+    {
+      "title": "Wine 11.23 brings support for ARM64 macOS, vkd3d 2.2, and more ARM64 improvements",
+      "url": "https://www.gamingonlinux.com/2026/11/wine-11-23-brings-support-for-arm64-macos-vkd3d-2-2-and-more-arm64-improvements/",
+      "source": "GamingOnLinux",
+      "publishedAt": "2026-11-30T07:53:49+00:00",
+      "image": null
+    },
+    {
+      "title": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-11-30T01:23:19+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/4Taq5FPtXRPzwaftWTkQSf-1920-80.jpg"
+    },
+    {
+      "title": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
+      "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-11-30T00:23:33+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/A5SeDT4A9p7LLg5uujEnm8-1920-80.jpg"
+    },
+    {
+      "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-11-29T23:16:08+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/Lniqu8a87y9qE9LHy43r3F-1920-80.jpg"
+    },
+    {
       "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
       "source": "PC Gamer",
       "publishedAt": "2026-11-29T19:46:57+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/ugZRyozN4UKWz3k5EyPTAC-1920-80.jpg"
-    },
-    {
-      "title": "If I had $100 to spend on Cyber Monday deals, I'd pick up this gaming mouse, controller, headset, keyboard, and have a little left over",
-      "url": "https://www.pcgamer.com/hardware/you-can-get-a-great-gaming-mouse-controller-keyboard-and-headset-in-the-black-friday-sales-for-less-than-the-price-of-gta-6-right-now/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-11-29T18:46:41+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/4FbvdpRawLuqUWsDq89gnj-1920-80.jpg"
-    },
-    {
-      "title": "These are the three best Cyber Monday gaming keyboard deals under $55 – budget bangers from Razer, MSI and NaughShark",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/these-are-the-three-best-cyber-monday-gaming-keyboard-deals-under-usd55-budget-bangers-from-razer-msi-and-naughshark/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-11-29T18:43:20+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/nLkK67nyptRqSRhZENcCVW-1920-80.jpg"
-    },
-    {
-      "title": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer",
-      "url": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-11-29T17:54:50+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/gXbf3XWrWBKnqnJLKFaaWD-1920-80.jpg"
     },
     {
       "title": "Before creating Mass Effect 2, a BioWare dev says he was told to play Gears of War and Call of Duty",
@@ -68,27 +89,6 @@
       "url": "https://www.gamingonlinux.com/2026/11/proton-experimental-updated-with-fixes-for-strange-brigade-fbc-firebreak-terminator-dark-fate-defiance-and-more/",
       "source": "GamingOnLinux",
       "publishedAt": "2026-11-27T17:23:20+00:00",
-      "image": null
-    },
-    {
-      "title": "Hollow Knight: Silksong - Sea of Sorrow arrives December 11",
-      "url": "https://www.gamingonlinux.com/2026/11/hollow-knight-silksong-sea-of-sorrow-arrives-december-11/",
-      "source": "GamingOnLinux",
-      "publishedAt": "2026-11-27T15:28:01+00:00",
-      "image": null
-    },
-    {
-      "title": "Linux Mint 27 Beta brings full Wayland support to Cinnamon",
-      "url": "https://www.gamingonlinux.com/2026/11/linux-mint-27-beta-brings-full-wayland-support-to-cinnamon/",
-      "source": "GamingOnLinux",
-      "publishedAt": "2026-11-27T15:21:40+00:00",
-      "image": null
-    },
-    {
-      "title": "Immersive sim dino-horror FPS 'Athanasia' enters Early Access",
-      "url": "https://www.gamingonlinux.com/2026/11/immersive-sim-dino-horror-fps-athanasia-enters-early-access/",
-      "source": "GamingOnLinux",
-      "publishedAt": "2026-11-27T14:56:17+00:00",
       "image": null
     }
   ]
