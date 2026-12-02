@@ -1,67 +1,94 @@
 {
-  "updatedAt": "2026-12-01T02:13:47.555183+00:00",
+  "updatedAt": "2026-12-02T02:41:10.415753+00:00",
   "sources": [
-    "GamesRadar+",
-    "GamingOnLinux"
+    "PC Gamer",
+    "GamingOnLinux",
+    "GamesRadar+"
   ],
-  "unavailableSources": [
-    "PC Gamer"
-  ],
+  "unavailableSources": [],
   "articles": [
     {
-      "title": "Skyblivion, the fan-made Oblivion remake in Skyrim's engine, sets Q1 2027 release date",
-      "url": "https://www.gamesradar.com/games/the-elder-scrolls/skyblivion-the-fan-made-oblivion-remake-being-developed-in-skyrims-engine-sets-q1-2027-release-date/",
+      "title": "Hideo Kojima wants to release OD without revealing anything so that it's as scary as possible",
+      "url": "https://www.gamesradar.com/games/horror/hideo-kojima-wants-to-release-horror-game-od-without-revealing-anything-so-that-its-as-scary-as-possible/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-01T00:49:36+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/yV5uZNvQscipUphZD4w7Va-1920-80.jpg"
+      "publishedAt": "2026-12-02T01:05:18+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/DDN83vMNo9YPv8arZpnK6b-1920-80.jpg"
     },
     {
-      "title": "Rockstar boss Sam Houser found it \"frustrating\" that \"movies got away with so much more than games\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-sam-houser-found-it-frustrating-that-movies-got-away-with-so-much-more-than-games-former-grand-theft-auto-lead-says/",
+      "title": "Rockstar says GTA 6 feels \"almost infinite\" but \"each individual encounter still feels hand-crafted\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-says-gta-6-can-feel-almost-infinite-but-each-individual-encounter-still-feels-hand-crafted-and-with-a-human-behind-it/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-01T00:25:27+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/CevWitg9Hm9wpqsxxTNTUV-1920-80.jpg"
+      "publishedAt": "2026-12-02T00:28:02+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/WwKEZZsWvCsbcDRVRxRC9L-1920-80.jpg"
     },
     {
-      "title": "Ocarina of Time remake is a reminder that \"not much does it better\" than Zelda, Hades 2 lead says",
-      "url": "https://www.gamesradar.com/games/the-legend-of-zelda/ocarina-of-time-remake-is-a-reminder-that-not-much-does-it-better-than-zelda-hades-2-lead-says-you-wouldnt-know-that-its-as-old-of-a-game-as-it-is/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-11-30T22:58:37+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/fxX9dpw6yEsh3s3WguLyaj-1920-80.jpg"
+      "title": "GTA 6 Legendary Animals: How to find the unique buck",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-02T00:19:07+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/59wUMHG5fdoeJbPeQ5oaBf-1920-80.jpg"
     },
     {
-      "title": "Valve can't handle all the games coming to Steam, cancels February Next Fest to focus on fixing it",
-      "url": "https://www.gamesradar.com/games/valve-cant-handle-all-the-games-coming-to-steam-cancels-the-february-next-fest-event-to-focus-on-fixing-it/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-11-30T22:18:35+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/Akh2QCcXR3ysWNXUPDdn2g-1920-80.jpg"
+      "title": "GTA 6 Legendary Animals: How to find the unique black bear",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-02T00:14:18+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/w7AKo5g83FhnDcp4SzpHjB-1920-80.jpg"
     },
     {
-      "title": "The first itch.io Showcase featured lots of great indie games - here's the full rundown",
-      "url": "https://www.gamingonlinux.com/2026/11/the-first-itch-io-showcase-featured-lots-of-great-indie-games-heres-the-full-rundown/",
+      "title": "Years before Final Fantasy 7, Tetsuya Nomura was a pixel artist with \"a bias against 3D\"",
+      "url": "https://www.gamesradar.com/games/jrpg/years-before-kingdom-hearts-and-final-fantasy-7-tetsuya-nomura-was-a-pixel-artist-with-a-bias-against-3d-because-polygons-felt-like-a-pain-to-work-with/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-01T22:53:04+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/DNAom3znAoQAziNRJB2aEm-1920-80.jpg"
+    },
+    {
+      "title": "Steam AI disclosures are up nearly 500% in 2 years, and most games never crack 10 concurrent players",
+      "url": "https://www.gamesradar.com/games/valve-doesnt-want-to-talk-about-it-but-steams-slop-problem-is-obvious-ai-disclosures-are-up-nearly-500-percent-in-2-years-and-most-games-never-crack-10-concurrent-players/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-01T21:53:50+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/NPpMr4xqLXHhSvo7Me22zY-1920-80.jpg"
+    },
+    {
+      "title": "MindsEye studio reportedly sues YouTuber for nearly $200 million over sabotage allegations",
+      "url": "https://www.pcgamer.com/games/action/mindseye-studio-reportedly-sues-youtuber-for-nearly-usd200-million-over-sabotage-allegations/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-01T21:05:39+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/wVNDmKCJ4JNVAVdzfHU5Gd-1920-80.jpg"
+    },
+    {
+      "title": "'We are getting more deranged': Caves of Qud's upcoming DLC is letting its devs get even weirder",
+      "url": "https://www.pcgamer.com/games/roguelike/we-are-getting-more-deranged-caves-of-quds-upcoming-dlc-is-letting-its-devs-get-even-weirder/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-01T19:01:52+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/b5so2tzrV2KXj8GnQKr7Mm-1920-80.jpg"
+    },
+    {
+      "title": "Check out some of the best rated Steam Deck Verified games from November 2026",
+      "url": "https://www.gamingonlinux.com/2026/12/check-out-some-of-the-best-rated-steam-deck-verified-games-from-november-2026/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-11-30T10:16:38+00:00",
+      "publishedAt": "2026-12-01T12:37:14+00:00",
       "image": null
     },
     {
-      "title": "Team Cherry (Hollow Knight) launches a publishing label with three new games coming to Linux",
-      "url": "https://www.gamingonlinux.com/2026/11/team-cherry-hollow-knight-launches-a-publishing-label-with-three-new-games-coming-to-linux/",
+      "title": "Early report - Warhammer 40,000: Dawn of War IV on Linux",
+      "url": "https://www.gamingonlinux.com/2026/12/early-report-warhammer-40-000-dawn-of-war-iv-on-linux/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-11-30T09:22:00+00:00",
+      "publishedAt": "2026-12-01T11:56:16+00:00",
       "image": null
     },
     {
-      "title": "Fans of XCOM really need to check out Cyber Knights: Flashpoint, with a big update and discount",
-      "url": "https://www.gamingonlinux.com/2026/11/fans-of-xcom-really-need-to-check-out-cyber-knights-flashpoint-with-a-big-update-and-discount/",
+      "title": "Fanatical's Killer Bundle (BundleFestive 2026) is another great deal",
+      "url": "https://www.gamingonlinux.com/2026/12/fanaticals-killer-bundle-bundlefestive-2026-is-another-great-deal/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-11-30T09:08:57+00:00",
+      "publishedAt": "2026-12-01T09:55:43+00:00",
       "image": null
     },
     {
-      "title": "The awesome looking vehicle combat game FUMES just added a big \"kinda\" Rally update",
-      "url": "https://www.gamingonlinux.com/2026/11/the-awesome-looking-vehicle-combat-game-fumes-just-added-a-big-kinda-rally-update/",
+      "title": "Minecraft Dungeons II is now Verified on Steam Deck and Steam Machine",
+      "url": "https://www.gamingonlinux.com/2026/12/minecraft-dungeons-ii-is-now-verified-on-steam-deck-and-steam-machine/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-11-30T08:57:51+00:00",
+      "publishedAt": "2026-12-01T09:46:08+00:00",
       "image": null
     }
   ]
