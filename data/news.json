@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:58:00.147578+00:00",
+  "updatedAt": "2026-12-04T20:54:25.158411+00:00",
   "sources": [
     "GamesRadar+",
     "PC Gamer",
@@ -8,87 +8,87 @@
   "unavailableSources": [],
   "articles": [
     {
-      "title": "W4 Games donated console porting tech to the Godot Engine foundation (so it's now free)",
-      "url": "https://www.gamingonlinux.com/2026/12/w4-games-donated-console-porting-tech-to-the-godot-engine-foundation-so-its-now-free/",
+      "title": "GTA 6 development archives will be preserved at the National Library of France",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-04T20:07:24+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/WCUSnDP6CwC78uviCLYwfU-1920-80.jpg"
+    },
+    {
+      "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
+      "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-04T19:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/yAir7voj7MvYfVSoJ4MEHS-1920-80.png"
+    },
+    {
+      "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
+      "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-04T19:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/tDY8SBMRtGvceFA5BtSCJR-1920-80.jpg"
+    },
+    {
+      "title": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters",
+      "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-04T18:34:37+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/G5YGr9GNXFufSAngkHiC3i-1920-80.jpg"
+    },
+    {
+      "title": "Mass Effect and Dragon Age veteran: \"The transition from 2D to 3D was a tidal wave, a tsunami through the industry\"",
+      "url": "https://www.gamesradar.com/games/mass-effect/quote-of-the-day-by-mass-effect-and-dragon-age-veteran-the-transition-from-2d-to-3d-was-a-tidal-wave-a-tsunami-through-the-industry/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-04T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/u9eJ4yo9dqi3AiubM48XuQ-1920-80.jpg"
+    },
+    {
+      "title": "Activision's new Halo game sounds like the classic FPS, with a single-player and co-op campaign",
+      "url": "https://www.gamesradar.com/games/halo/activisions-new-halo-game-sounds-like-the-classic-fps-with-single-player-and-co-op-alongside-vehicle-gameplay-and-the-original-combat-sandbox-according-to-job-listing/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-04T17:51:58+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/xcrDd9ehhhCX74EfbyUvga-1920-80.jpg"
+    },
+    {
+      "title": "How to tell which GTA 6 buildings you can enter for hidden loot and more",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-04T17:43:16+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/sL36UoASopsJpnh9PhTpsZ-1920-80.jpg"
+    },
+    {
+      "title": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
+      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-04T17:29:48+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/LN8CSseFEMbGk36HSjffdK-1920-80.jpg"
+    },
+    {
+      "title": "VKD3D-Proton version 3.2 out now, should enable more new games to \"just work\"",
+      "url": "https://www.gamingonlinux.com/2026/12/vkd3d-proton-version-3-2-out-now-should-enable-more-new-games-to-just-work/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-04T07:48:57+00:00",
+      "publishedAt": "2026-12-04T15:26:45+00:00",
       "image": null
     },
     {
-      "title": "How to get the Gallivanter Baller ST-D in GTA 6",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-04T05:24:23+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/bYRfUDJE9tRGznkn69AG8G-1920-80.jpg"
-    },
-    {
-      "title": "All active Petit Planet codes for December 2026 at launch",
-      "url": "https://www.pcgamer.com/games/life-sim/petit-planet-codes/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-04T04:38:58+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/R5WrSknMqiNZTyvzoaqKX7-1920-80.jpg"
-    },
-    {
-      "title": "How to get the Ascot Paragon in GTA 6",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-04T04:09:36+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/eN26P3DRLi8uyqm9zcUu5B-1920-80.jpg"
-    },
-    {
-      "title": "Sen. Kennedy slams Jensen Huang over affair: 'Do you think Elvis is still alive?'",
-      "url": "https://www.pcgamer.com/software/ai/sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvis-is-still-alive/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-04T01:50:30+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/jA5mTs85wTdzH2E3GLmgWh-1920-80.jpg"
-    },
-    {
-      "title": "Larian says RPG players \"who like to min-max everything\" will have a bad time in Divinity",
-      "url": "https://www.gamesradar.com/games/rpg/larian-says-rpg-players-who-like-to-min-max-everything-will-struggle-with-divinity-because-the-entire-world-changes-based-on-your-choices/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-04T00:41:11+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/wLpCxGtSBiA3RPtnLKqqnZ-1920-80.jpg"
-    },
-    {
-      "title": "Star Wars Zero Company could be coming to Switch 2 if a Taiwan ratings board is to be believed",
-      "url": "https://www.gamesradar.com/games/strategy/star-wars-zero-company-could-be-coming-to-switch-2-if-a-taiwan-ratings-board-is-to-be-believed/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-03T23:28:16+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/zt5KbX2AAjmtjNRqyspAFZ-1920-80.jpg"
-    },
-    {
-      "title": "Divinity makes Baldur's Gate 3 \"look like it was a linear game,\" Larian boss Swen Vincke says",
-      "url": "https://www.gamesradar.com/games/rpg/divinity-makes-baldurs-gate-3-look-like-it-was-a-linear-game-larian-boss-swen-vincke-says-weve-never-done-something-like-this-before/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-03T22:49:49+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/xV5cJVBezzJhcTNCn9yzb9-1920-80.jpg"
-    },
-    {
-      "title": "Bungie addresses \"the haters\" as it tries to save Marathon, admits \"the public is correctly dubious\"",
-      "url": "https://www.gamesradar.com/games/fps/bungie-addresses-the-haters-as-it-tries-to-save-marathon-admits-the-public-is-correctly-so-dubious-about-approaching-the-game/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-03T21:57:14+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/cJi5CNwHoDi7CF9acRYW5K-1920-80.jpg"
-    },
-    {
-      "title": "Broken Sword - The Smoking Mirror: Reforged set to arrive January 21, 2027",
-      "url": "https://www.gamingonlinux.com/2026/12/broken-sword-the-smoking-mirror-reforged-set-to-arrive-january-21-2027/",
+      "title": "Here's what was announced during Devolver Direct 2026",
+      "url": "https://www.gamingonlinux.com/2026/12/heres-what-was-announced-during-devolver-direct-2026/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-03T14:00:54+00:00",
+      "publishedAt": "2026-12-04T10:44:37+00:00",
       "image": null
     },
     {
-      "title": "Tabletop Simulator 2.0 Beta overhauls everything, bringing support for Steam Deck / Steam Machine and Steam Frame",
-      "url": "https://www.gamingonlinux.com/2026/12/tabletop-simulator-2-0-beta-overhauls-everything-bringing-support-for-steam-deck-steam-machine-and-steam-frame/",
+      "title": "Bazzite Linux gets a quick 'Fortnite Update' release to support Easy Anti-Cheat V2",
+      "url": "https://www.gamingonlinux.com/2026/12/bazzite-linux-gets-a-quick-fortnite-update-release-to-support-easy-anti-cheat-v2/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-03T12:39:17+00:00",
+      "publishedAt": "2026-12-04T10:28:35+00:00",
       "image": null
     },
     {
-      "title": "Trench Engr. is an RTS where you're an engineer digging the dirt in WWI",
-      "url": "https://www.gamingonlinux.com/2026/12/trench-engr-is-an-rts-where-youre-an-engineer-digging-the-dirt-in-wwi/",
+      "title": "Dispatch is now confirmed to be getting a second season",
+      "url": "https://www.gamingonlinux.com/2026/12/dispatch-is-now-confirmed-to-be-getting-a-second-season/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-03T10:23:49+00:00",
+      "publishedAt": "2026-12-04T09:18:08+00:00",
       "image": null
     }
   ]
