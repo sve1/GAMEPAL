@@ -1,18 +1,60 @@
 {
-  "updatedAt": "2026-12-04T20:54:25.158411+00:00",
+  "updatedAt": "2026-12-05T07:52:27.521747+00:00",
   "sources": [
-    "GamesRadar+",
     "PC Gamer",
+    "GamesRadar+",
     "GamingOnLinux"
   ],
   "unavailableSources": [],
   "articles": [
     {
-      "title": "GTA 6 development archives will be preserved at the National Library of France",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
+      "title": "The game that saw Palworld's riff on Pokemon and said 'hold my beer' reveals another creature clone",
+      "url": "https://www.gamesradar.com/games/survival/the-game-that-saw-palworlds-pokemon-like-monsters-and-said-hold-my-beer-reveals-its-most-blatant-creature-clone-yet-literally-just-sekhmet/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-04T20:07:24+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/WCUSnDP6CwC78uviCLYwfU-1920-80.jpg"
+      "publishedAt": "2026-12-05T01:14:13+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/m3PsABJaxkLziLVpJ5mmBf-1920-80.jpg"
+    },
+    {
+      "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
+      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-05T00:41:02+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/DhEnqf9GXJjQe4EvNVtoQj-1920-80.jpg"
+    },
+    {
+      "title": "Outliving BioWare, Star Wars: The Old Republic is getting another massive content update",
+      "url": "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-04T23:51:10+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/ezbZCdvzkFGaFVJnyWnPUD-1920-80.jpg"
+    },
+    {
+      "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
+      "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-04T23:38:18+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/DYqApreeSKHmwkcjR5QU47-1920-80.jpg"
+    },
+    {
+      "title": "Diablo 4 players are tracking the season 16 changes Blizzard didn't mention",
+      "url": "https://www.gamesradar.com/games/diablo/diablo-4-players-are-tracking-the-season-16-changes-blizzard-didnt-mention-like-mythics-dropping-way-more-consistently/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-04T22:31:15+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/6gs9xWpbm99UuooztWNErh-1920-80.jpg"
+    },
+    {
+      "title": "Square Enix hears your demands for more classic JRPGs: \"I see the many expectations\"",
+      "url": "https://www.gamesradar.com/games/jrpg/square-enix-hears-your-demands-for-more-classic-jrpgs-i-see-the-many-expectations-that-people-have-been-voicing/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-04T22:14:25+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/gBmNXst3wRMVoj4ar5nCLJ-1920-80.jpg"
+    },
+    {
+      "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
+      "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-04T22:13:26+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/vjmTQpWCeYZQM25d8J6P7C-1920-80.jpg"
     },
     {
       "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
@@ -20,48 +62,6 @@
       "source": "PC Gamer",
       "publishedAt": "2026-12-04T19:00:00+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/yAir7voj7MvYfVSoJ4MEHS-1920-80.png"
-    },
-    {
-      "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
-      "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-04T19:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/tDY8SBMRtGvceFA5BtSCJR-1920-80.jpg"
-    },
-    {
-      "title": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters",
-      "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-04T18:34:37+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/G5YGr9GNXFufSAngkHiC3i-1920-80.jpg"
-    },
-    {
-      "title": "Mass Effect and Dragon Age veteran: \"The transition from 2D to 3D was a tidal wave, a tsunami through the industry\"",
-      "url": "https://www.gamesradar.com/games/mass-effect/quote-of-the-day-by-mass-effect-and-dragon-age-veteran-the-transition-from-2d-to-3d-was-a-tidal-wave-a-tsunami-through-the-industry/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-04T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/u9eJ4yo9dqi3AiubM48XuQ-1920-80.jpg"
-    },
-    {
-      "title": "Activision's new Halo game sounds like the classic FPS, with a single-player and co-op campaign",
-      "url": "https://www.gamesradar.com/games/halo/activisions-new-halo-game-sounds-like-the-classic-fps-with-single-player-and-co-op-alongside-vehicle-gameplay-and-the-original-combat-sandbox-according-to-job-listing/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-04T17:51:58+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/xcrDd9ehhhCX74EfbyUvga-1920-80.jpg"
-    },
-    {
-      "title": "How to tell which GTA 6 buildings you can enter for hidden loot and more",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-04T17:43:16+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/sL36UoASopsJpnh9PhTpsZ-1920-80.jpg"
-    },
-    {
-      "title": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-04T17:29:48+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/LN8CSseFEMbGk36HSjffdK-1920-80.jpg"
     },
     {
       "title": "VKD3D-Proton version 3.2 out now, should enable more new games to \"just work\"",
