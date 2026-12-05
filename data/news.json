@@ -1,94 +1,94 @@
 {
-  "updatedAt": "2026-12-05T07:52:27.521747+00:00",
+  "updatedAt": "2026-12-05T20:33:36.802964+00:00",
   "sources": [
-    "PC Gamer",
     "GamesRadar+",
+    "PC Gamer",
     "GamingOnLinux"
   ],
   "unavailableSources": [],
   "articles": [
     {
-      "title": "The game that saw Palworld's riff on Pokemon and said 'hold my beer' reveals another creature clone",
-      "url": "https://www.gamesradar.com/games/survival/the-game-that-saw-palworlds-pokemon-like-monsters-and-said-hold-my-beer-reveals-its-most-blatant-creature-clone-yet-literally-just-sekhmet/",
+      "title": "Fortnite Infinite makes major changes with first-person Battle Royale mode and endless \"run\" system",
+      "url": "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-05T01:14:13+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/m3PsABJaxkLziLVpJ5mmBf-1920-80.jpg"
+      "publishedAt": "2026-12-05T20:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/VoFcyfv8Bjen5vYWqqWeqD-1920-80.jpg"
     },
     {
-      "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
-      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+      "title": "How to install fan missions in Thief Remastered, with or without Steam Workshop",
+      "url": "https://www.pcgamer.com/games/fps/how-to-install-fan-missions-in-thief-remastered-with-or-without-steam-workshop/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-05T00:41:02+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/DhEnqf9GXJjQe4EvNVtoQj-1920-80.jpg"
+      "publishedAt": "2026-12-05T18:48:47+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/2329FTLAC25YtiQ62QYB2Q-1920-80.jpg"
     },
     {
-      "title": "Outliving BioWare, Star Wars: The Old Republic is getting another massive content update",
-      "url": "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/",
+      "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-05T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/XAxxN7NsBmLVdsWmZxZ3iG-1920-80.png"
+    },
+    {
+      "title": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was",
+      "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-05T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/BL7vZy2jjQ5UnSoyYyVnX3-1920-80.jpg"
+    },
+    {
+      "title": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
+      "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-05T17:35:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/rBmEVvxqf6vrroNAQ6daXc-1920-80.jpg"
+    },
+    {
+      "title": "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-04T23:51:10+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/ezbZCdvzkFGaFVJnyWnPUD-1920-80.jpg"
+      "publishedAt": "2026-12-05T14:46:05+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/hDEpCpbkvXZtvrswTnCNom-1920-80.jpg"
     },
     {
-      "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
-      "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-04T23:38:18+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/DYqApreeSKHmwkcjR5QU47-1920-80.jpg"
-    },
-    {
-      "title": "Diablo 4 players are tracking the season 16 changes Blizzard didn't mention",
-      "url": "https://www.gamesradar.com/games/diablo/diablo-4-players-are-tracking-the-season-16-changes-blizzard-didnt-mention-like-mythics-dropping-way-more-consistently/",
+      "title": "The Social Rework",
+      "url": "https://www.gamesradar.com/games/co-op/the-social-rework-from-peak-to-wardogs-the-changing-face-of-fun-with-friends/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-04T22:31:15+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/6gs9xWpbm99UuooztWNErh-1920-80.jpg"
+      "publishedAt": "2026-12-05T14:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/ojMj37LgFSbKPFnK2hMuXE-1920-80.jpg"
     },
     {
-      "title": "Square Enix hears your demands for more classic JRPGs: \"I see the many expectations\"",
-      "url": "https://www.gamesradar.com/games/jrpg/square-enix-hears-your-demands-for-more-classic-jrpgs-i-see-the-many-expectations-that-people-have-been-voicing/",
+      "title": "Warsaw is set to name a street after Geralt of Rivia in honor of Poland's The Witcher series",
+      "url": "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-04T22:14:25+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/gBmNXst3wRMVoj4ar5nCLJ-1920-80.jpg"
+      "publishedAt": "2026-12-05T13:48:22+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/99ZWxQe29sBrMQAvHa8Pfb-1920-80.jpg"
     },
     {
-      "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
-      "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-04T22:13:26+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/vjmTQpWCeYZQM25d8J6P7C-1920-80.jpg"
-    },
-    {
-      "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
-      "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-04T19:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/yAir7voj7MvYfVSoJ4MEHS-1920-80.png"
-    },
-    {
-      "title": "VKD3D-Proton version 3.2 out now, should enable more new games to \"just work\"",
-      "url": "https://www.gamingonlinux.com/2026/12/vkd3d-proton-version-3-2-out-now-should-enable-more-new-games-to-just-work/",
+      "title": "Heroic Games Launcher 3.0 Beta 2 is another feature-filled update",
+      "url": "https://www.gamingonlinux.com/2026/12/heroic-games-launcher-3-0-beta-2-is-another-feature-filled-update/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-04T15:26:45+00:00",
+      "publishedAt": "2026-12-05T09:56:44+00:00",
       "image": null
     },
     {
-      "title": "Here's what was announced during Devolver Direct 2026",
-      "url": "https://www.gamingonlinux.com/2026/12/heres-what-was-announced-during-devolver-direct-2026/",
+      "title": "Epic Games Launcher Preview for Linux adds in GE-Proton 11-14",
+      "url": "https://www.gamingonlinux.com/2026/12/epic-games-launcher-preview-for-linux-adds-in-ge-proton-11-14/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-04T10:44:37+00:00",
+      "publishedAt": "2026-12-05T09:13:10+00:00",
       "image": null
     },
     {
-      "title": "Bazzite Linux gets a quick 'Fortnite Update' release to support Easy Anti-Cheat V2",
-      "url": "https://www.gamingonlinux.com/2026/12/bazzite-linux-gets-a-quick-fortnite-update-release-to-support-easy-anti-cheat-v2/",
+      "title": "Proton Experimental brings fixes for Gray Zone Warfare, Warcraft III: Reforged and more",
+      "url": "https://www.gamingonlinux.com/2026/12/proton-experimental-brings-fixes-for-gray-zone-warfare-warcraft-iii-reforged-and-more/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-04T10:28:35+00:00",
+      "publishedAt": "2026-12-05T08:55:47+00:00",
       "image": null
     },
     {
-      "title": "Dispatch is now confirmed to be getting a second season",
-      "url": "https://www.gamingonlinux.com/2026/12/dispatch-is-now-confirmed-to-be-getting-a-second-season/",
+      "title": "We're on the road to Wine 12.0 with a first release candidate",
+      "url": "https://www.gamingonlinux.com/2026/12/were-on-the-road-to-wine-12-0-with-a-first-release-candidate/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-04T09:18:08+00:00",
+      "publishedAt": "2026-12-05T08:50:14+00:00",
       "image": null
     }
   ]
