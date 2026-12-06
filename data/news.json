@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-05T20:33:36.802964+00:00",
+  "updatedAt": "2026-12-06T07:39:24.754387+00:00",
   "sources": [
     "GamesRadar+",
-    "PC Gamer",
-    "GamingOnLinux"
+    "GamingOnLinux",
+    "PC Gamer"
   ],
   "unavailableSources": [],
   "articles": [
+    {
+      "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-06T02:39:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/bfKvMQgk5kkiG7Y9AHw7VY-1920-80.jpg"
+    },
+    {
+      "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
+      "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-06T00:14:51+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/sqLSZ3egnaCfSorGaSNRQH-1920-80.jpg"
+    },
+    {
+      "title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-05T21:02:14+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/eZhzZ6cdkNbbu4wEmkrJrP-1920-80.png"
+    },
+    {
+      "title": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
+      "url": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-05T20:46:28+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/25r6uBnKjH5EF2v5CMgju4-1920-80.jpg"
+    },
     {
       "title": "Fortnite Infinite makes major changes with first-person Battle Royale mode and endless \"run\" system",
       "url": "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/",
       "source": "GamesRadar+",
       "publishedAt": "2026-12-05T20:00:00+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/VoFcyfv8Bjen5vYWqqWeqD-1920-80.jpg"
-    },
-    {
-      "title": "How to install fan missions in Thief Remastered, with or without Steam Workshop",
-      "url": "https://www.pcgamer.com/games/fps/how-to-install-fan-missions-in-thief-remastered-with-or-without-steam-workshop/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-05T18:48:47+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/2329FTLAC25YtiQ62QYB2Q-1920-80.jpg"
-    },
-    {
-      "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-05T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/XAxxN7NsBmLVdsWmZxZ3iG-1920-80.png"
-    },
-    {
-      "title": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was",
-      "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-05T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/BL7vZy2jjQ5UnSoyYyVnX3-1920-80.jpg"
-    },
-    {
-      "title": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
-      "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-05T17:35:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/rBmEVvxqf6vrroNAQ6daXc-1920-80.jpg"
     },
     {
       "title": "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian",

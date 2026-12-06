@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:33:36.802964+00:00",
+  "updatedAt": "2026-12-06T07:39:24.754387+00:00",
   "source": "FreeToGame",
   "url": "https://www.freetogame.com/api-doc",
   "games": [
@@ -613,6 +613,19 @@
       "developer": "HoYoVerse",
       "release_date": "2023-04-26",
       "freetogame_profile_url": "https://www.freetogame.com/honkai-star-rail"
+    },
+    {
+      "id": 657,
+      "title": "Petit Planet",
+      "thumbnail": "https://www.freetogame.com/g/657/thumbnail.jpg",
+      "short_description": "An adorable free-to-play life sim.",
+      "game_url": "https://www.freetogame.com/open/petit-planet",
+      "genre": "Simulation",
+      "platform": "PC (Windows)",
+      "publisher": "HoYoverse",
+      "developer": "HoYoverse",
+      "release_date": "2026-12-04",
+      "freetogame_profile_url": "https://www.freetogame.com/petit-planet"
     },
     {
       "id": 653,
