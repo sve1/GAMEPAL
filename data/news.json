@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:35:24.317942+00:00",
+  "updatedAt": "2026-12-07T08:20:00.824789+00:00",
   "sources": [
     "PC Gamer",
     "GamingOnLinux",
@@ -7,6 +7,34 @@
   ],
   "unavailableSources": [],
   "articles": [
+    {
+      "title": "ProtonPlus v0.6.10 adds easy Steam launch options searching",
+      "url": "https://www.gamingonlinux.com/2026/12/protonplus-v0-6-10-adds-easy-steam-launch-options-searching/",
+      "source": "GamingOnLinux",
+      "publishedAt": "2026-12-07T08:07:15+00:00",
+      "image": null
+    },
+    {
+      "title": "GE-Proton 11-17 brings plenty more Wayland fixes",
+      "url": "https://www.gamingonlinux.com/2026/12/ge-proton-11-17-brings-plenty-more-wayland-fixes/",
+      "source": "GamingOnLinux",
+      "publishedAt": "2026-12-07T08:01:24+00:00",
+      "image": null
+    },
+    {
+      "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
+      "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-07T01:41:42+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/4KwAaLtU2NfV6UySFU8eLf-1920-80.jpg"
+    },
+    {
+      "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-06T23:17:36+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/Tvs3inu4TfiWKkqjFdZc4Q-1920-80.jpg"
+    },
     {
       "title": "Mortal Kombat co-creator Ed Boon says the next game in the fighting series won't be another reboot",
       "url": "https://www.gamesradar.com/games/mortal-kombat/mortal-kombat-co-creator-ed-boon-shoots-down-rumors-says-the-next-game-in-the-fighting-series-wont-be-another-reboot/",
@@ -27,20 +55,6 @@
       "source": "PC Gamer",
       "publishedAt": "2026-12-06T18:27:58+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg"
-    },
-    {
-      "title": "What's your go-to cosy gaming soundtrack for the winter months?",
-      "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-06T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/s9pC6Vx9rq8MRjAhKBs6sF-1920-80.jpg"
-    },
-    {
-      "title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
-      "url": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-06T17:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/hRZehp8K6m4h2nmsX6ZyME-1920-80.png"
     },
     {
       "title": "GTA 6 is still a \"power fantasy,\" but Rockstar also asked \"what if there's something else?\"",
@@ -75,20 +89,6 @@
       "url": "https://www.gamingonlinux.com/2026/12/epic-games-launcher-preview-for-linux-adds-in-ge-proton-11-14/",
       "source": "GamingOnLinux",
       "publishedAt": "2026-12-05T09:13:10+00:00",
-      "image": null
-    },
-    {
-      "title": "Proton Experimental brings fixes for Gray Zone Warfare, Warcraft III: Reforged and more",
-      "url": "https://www.gamingonlinux.com/2026/12/proton-experimental-brings-fixes-for-gray-zone-warfare-warcraft-iii-reforged-and-more/",
-      "source": "GamingOnLinux",
-      "publishedAt": "2026-12-05T08:55:47+00:00",
-      "image": null
-    },
-    {
-      "title": "We're on the road to Wine 12.0 with a first release candidate",
-      "url": "https://www.gamingonlinux.com/2026/12/were-on-the-road-to-wine-12-0-with-a-first-release-candidate/",
-      "source": "GamingOnLinux",
-      "publishedAt": "2026-12-05T08:50:14+00:00",
       "image": null
     }
   ]
