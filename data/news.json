@@ -1,67 +1,74 @@
 {
-  "updatedAt": "2026-12-13T04:31:36.300200+00:00",
+  "updatedAt": "2026-12-13T21:43:20.702736+00:00",
   "sources": [
     "PC Gamer",
-    "GamesRadar+",
-    "GamingOnLinux"
+    "GamingOnLinux",
+    "GamesRadar+"
   ],
   "unavailableSources": [],
   "articles": [
     {
-      "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
-      "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+      "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+      "url": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-13T04:00:56+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/tGP4ss3Zs7bmR9BVfRDa73-1920-80.jpg"
+      "publishedAt": "2026-12-13T19:31:40+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg"
     },
     {
-      "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
+      "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
+      "url": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-13T01:41:30+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg"
+      "publishedAt": "2026-12-13T18:41:21+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1920-80.jpg"
     },
     {
-      "title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+      "title": "Pragmata was so bad early that Capcom's own QA team said, \"Give back the development time you used\"",
+      "url": "https://www.gamesradar.com/games/action/pragmata-was-so-bad-in-early-play-tests-that-capcoms-own-qa-team-said-give-back-the-development-time-you-used/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-13T18:30:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/2B5u8VpcPdy8yuZrfpqmoe-1920-80.jpg"
+    },
+    {
+      "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+      "url": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-12T23:15:23+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/D6fcS3BVEv8tL3xkLXtkeP-1920-80.jpg"
+      "publishedAt": "2026-12-13T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/tLSMqadpch44gnK34XX8MG-1920-80.jpg"
     },
     {
-      "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
-      "url": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
+      "title": "Ex-BioWare legends and Exodus developers want to fill the void left by Mass Effect studio closure",
+      "url": "https://www.gamesradar.com/games/rpg/ex-bioware-legends-and-exodus-developers-want-to-fill-the-void-left-by-mass-effect-studio-closure-we-want-to-prove-ourselves/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-13T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/pHeoMwx7ddYV3zPBRQ3eK4-1920-80.jpg"
+    },
+    {
+      "title": "How Pragmata went from at risk of being canceled to one of Capcom's best games in years",
+      "url": "https://www.gamesradar.com/games/action/how-pragmata-went-from-at-risk-of-being-canceled-to-one-of-capcoms-best-games-in-years-im-so-thankful-that-capcom-believed-in-the-game/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-13T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/2AFwHDGAh3pBpURN9Z3JyB-1920-80.jpg"
+    },
+    {
+      "title": "The Making of Mixtape: “I knew the track, and I put it on. That first hit, my god\"",
+      "url": "https://www.gamesradar.com/games/adventure/the-making-of-mixtape-i-knew-the-track-and-i-put-it-on-that-first-hit-my-god-it-moves-the-world-doesnt-it/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-13T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/BprziVjkvYZkNj7hZmN9uH-1920-80.jpg"
+    },
+    {
+      "title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
+      "url": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-12T21:02:18+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/dg33nQjuFTf4VpkPxTP83b-1920-80.jpg"
+      "publishedAt": "2026-12-13T17:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/GBPaiGzXSukv6QpUYrPuSY-1920-80.png"
     },
     {
-      "title": "Star Wars: Knights of the Old Republic 2 lead \"would be very sad\" if the KOTOR Remake messed around with the dialogue",
-      "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-would-be-very-sad-if-the-kotor-remake-messed-around-with-the-bioware-rpgs-dialogue/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-12T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/R8dDZJkPisoftjfm7Xgz7K-1920-80.jpg"
-    },
-    {
-      "title": "\"Just saying 'turn-based strategy game' turns people away\": Mewgenics creator says his hit roguelike was a tough sell",
-      "url": "https://www.gamesradar.com/games/strategy/mewgenics-creator-says-his-hit-roguelikes-greatest-strength-was-also-its-toughest-sell/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-12T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/e9xNmkKBzCduRt9SEoKsX9-1920-80.jpg"
-    },
-    {
-      "title": "Star Wars Knights of the Old Republic Remake isn't here to \"take the narrative in a new direction\"",
-      "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-builds-upon-the-original-but-devs-assure-the-rpg-isnt-here-to-take-the-narrative-in-a-new-direction/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-12T15:32:38+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/MGtajybgCrzrtgXtxwwx5m-1920-80.jpg"
-    },
-    {
-      "title": "The Witcher 4 reaches 1 million wishlists in under 24 hours since its Lady Gaga reveal",
-      "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-reaches-1-million-wishlists-in-under-24-hours-since-its-lady-gaga-reveal-cd-projekt-red-says/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-12T14:56:18+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/pVC8CLGsxtD7u4ZFGLm2Tg-1920-80.jpg"
+      "title": "Got the need for speed? Check out the Full Throttle Racing Bundle",
+      "url": "https://www.gamingonlinux.com/2026/12/got-the-need-for-speed-check-out-the-full-throttle-racing-bundle/",
+      "source": "GamingOnLinux",
+      "publishedAt": "2026-12-13T12:18:21+00:00",
+      "image": null
     },
     {
       "title": "Heroic Games Launcher 3.0 Beta 3 adds Humble Bundle support, plus improvements for itch.io and Epic Games",
@@ -82,13 +89,6 @@
       "url": "https://www.gamingonlinux.com/2026/12/proton-experimental-updated-with-fixes-for-attack-on-titan-3-hogwarts-legacy-and-others/",
       "source": "GamingOnLinux",
       "publishedAt": "2026-12-12T14:11:09+00:00",
-      "image": null
-    },
-    {
-      "title": "Hollow Knight: Silksong - Sea of Sorrow is out now",
-      "url": "https://www.gamingonlinux.com/2026/12/hollow-knight-silksong-sea-of-sorrow-is-out-now/",
-      "source": "GamingOnLinux",
-      "publishedAt": "2026-12-11T15:20:36+00:00",
       "image": null
     }
   ]
