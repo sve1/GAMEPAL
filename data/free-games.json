@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:39:25.386222+00:00",
+  "updatedAt": "2026-12-13T04:31:36.300200+00:00",
   "source": "FreeToGame",
   "url": "https://www.freetogame.com/api-doc",
   "games": [
@@ -613,6 +613,19 @@
       "developer": "HoYoVerse",
       "release_date": "2023-04-26",
       "freetogame_profile_url": "https://www.freetogame.com/honkai-star-rail"
+    },
+    {
+      "id": 600,
+      "title": "Path of Exile 2",
+      "thumbnail": "https://www.freetogame.com/g/600/thumbnail.jpg",
+      "short_description": "A free-to-play, next generation sequel to Grinding Gear Games popular action RPG.",
+      "game_url": "https://www.freetogame.com/open/path-of-exile-2",
+      "genre": "MMORPG",
+      "platform": "PC (Windows)",
+      "publisher": "Grinding Gear Games",
+      "developer": "Grinding Gear Games",
+      "release_date": "2026-12-11",
+      "freetogame_profile_url": "https://www.freetogame.com/path-of-exile-2"
     },
     {
       "id": 657,
