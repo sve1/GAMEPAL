@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:13:51.852461+00:00",
+  "updatedAt": "2026-12-15T13:59:07.479858+00:00",
   "source": "FreeToGame",
   "url": "https://www.freetogame.com/api-doc",
   "games": [
@@ -639,6 +639,19 @@
       "developer": "HoYoverse",
       "release_date": "2026-12-04",
       "freetogame_profile_url": "https://www.freetogame.com/petit-planet"
+    },
+    {
+      "id": 658,
+      "title": "Silver Palace",
+      "thumbnail": "https://www.freetogame.com/g/658/thumbnail.jpg",
+      "short_description": "A free-to-play open-world detective RPG.",
+      "game_url": "https://www.freetogame.com/open/silver-palace",
+      "genre": "RPG",
+      "platform": "PC (Windows)",
+      "publisher": "Elementa Games",
+      "developer": "Elementa Games",
+      "release_date": "2026-12-14",
+      "freetogame_profile_url": "https://www.freetogame.com/silver-palace"
     },
     {
       "id": 653,
