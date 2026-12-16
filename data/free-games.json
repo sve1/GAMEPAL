@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:37:38.048677+00:00",
+  "updatedAt": "2026-12-16T21:07:12.283478+00:00",
   "source": "FreeToGame",
   "url": "https://www.freetogame.com/api-doc",
   "games": [
@@ -171,6 +171,19 @@
       "developer": "Wargaming",
       "release_date": "2011-04-12",
       "freetogame_profile_url": "https://www.freetogame.com/world-of-tanks"
+    },
+    {
+      "id": 651,
+      "title": "Aniimo",
+      "thumbnail": "https://www.freetogame.com/g/651/thumbnail.jpg",
+      "short_description": "A free-to-play open-world creature taming game.",
+      "game_url": "https://www.freetogame.com/open/aniimo",
+      "genre": "RPG",
+      "platform": "PC (Windows)",
+      "publisher": "Pawprint Studio",
+      "developer": "Pawprint Studio",
+      "release_date": "2026-09-15",
+      "freetogame_profile_url": "https://www.freetogame.com/aniimo"
     },
     {
       "id": 645,
@@ -704,19 +717,6 @@
       "developer": "Stoke Games",
       "release_date": "2026-09-02",
       "freetogame_profile_url": "https://www.freetogame.com/tyr"
-    },
-    {
-      "id": 651,
-      "title": "Aniimo",
-      "thumbnail": "https://www.freetogame.com/g/651/thumbnail.jpg",
-      "short_description": "A free-to-play open-world creature taming game.",
-      "game_url": "https://www.freetogame.com/open/aniimo",
-      "genre": "RPG",
-      "platform": "PC (Windows)",
-      "publisher": "Pawprint Studio",
-      "developer": "Pawprint Studio",
-      "release_date": "2026-09-15",
-      "freetogame_profile_url": "https://www.freetogame.com/aniimo"
     },
     {
       "id": 649,

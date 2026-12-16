@@ -1,94 +1,94 @@
 {
-  "updatedAt": "2026-12-16T08:37:38.048677+00:00",
+  "updatedAt": "2026-12-16T21:07:12.283478+00:00",
   "sources": [
     "GamesRadar+",
-    "PC Gamer",
-    "GamingOnLinux"
+    "GamingOnLinux",
+    "PC Gamer"
   ],
   "unavailableSources": [],
   "articles": [
     {
-      "title": "Runescape for Linux gets an official Beta",
-      "url": "https://www.gamingonlinux.com/2026/12/runescape-for-linux-gets-an-official-beta/",
+      "title": "Silent Hill: Townfall's Jon McKellan on nailing 'that town' in a whole new way and painting the familiar \"in a different light\"",
+      "url": "https://www.gamesradar.com/games/silent-hill/silent-hill-townfalls-jon-mckellan-on-nailing-that-town-in-a-whole-new-way-and-painting-the-familiar-in-a-different-light/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-16T21:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/rAMvL9bdo5ZueahMPXoUE-1920-80.jpg"
+    },
+    {
+      "title": "As Bungie tries to get Marathon back on track, the FPS is getting a Free Starter Edition",
+      "url": "https://www.gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-16T20:51:08+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/LD3DZJn82A5UB7X8YAtTpf-1920-80.jpg"
+    },
+    {
+      "title": "Marathon is getting a free 'Starter Edition' in early 2027",
+      "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-16T20:25:45+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/dqZaALCQZnYquUqr5afbRF-1920-80.jpg"
+    },
+    {
+      "title": "Ex-CDPR lead hopes \"there's space\" in the RPG genre for The Witcher 4 and The Blood of Dawnwalker 2",
+      "url": "https://www.gamesradar.com/games/rpg/ex-cdpr-director-hopes-theres-space-in-the-rpg-genre-for-the-witcher-4-and-the-blood-of-dawnwalker-2-we-will-inspire-each-other-and-push-these-boundaries-in-different-directions/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-16T20:00:57+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/uwmHC4KmPN4rxirEkkJnDY-1920-80.jpg"
+    },
+    {
+      "title": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine",
+      "url": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-16T19:40:48+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/uyEje6YtnET6euVcPGbG3P-1920-80.jpg"
+    },
+    {
+      "title": "DokeV looks like Pixar's Grand Theft Auto in new gameplay trailer",
+      "url": "https://www.gamesradar.com/games/open-world/dokev-looks-like-pixars-grand-theft-auto-in-new-gameplay-trailer-but-im-starting-to-wonder-where-the-pokemon-influences-have-gone/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-16T18:47:11+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/eRVXHnmsss8nDJQdSUmgv4-1920-80.jpg"
+    },
+    {
+      "title": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
+      "url": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-16T18:31:07+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/KPNWYgUS5YhrwigwuYwG8c-1920-80.jpg"
+    },
+    {
+      "title": "Big Walk's Jake Strasser on the making of PC Gamer's 2026 GOTY",
+      "url": "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-16T18:28:38+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/QHe3USurQBcto4JbZK8BUJ-1920-80.jpg"
+    },
+    {
+      "title": "Electronic Arts to merge with Saudi Arabia's Savvy Games Group as Savvy Entertainment",
+      "url": "https://www.gamingonlinux.com/2026/12/electronic-arts-to-merge-with-saudi-arabias-savvy-games-group-as-savvy-entertainment/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-16T08:23:28+00:00",
+      "publishedAt": "2026-12-16T15:30:34+00:00",
       "image": null
     },
     {
-      "title": "Steam Replay 2026 is live giving you a yearly overview of your gaming",
-      "url": "https://www.gamingonlinux.com/2026/12/steam-replay-2026-is-live-giving-you-a-yearly-overview-of-your-gaming/",
+      "title": "Check out some of the highest rated Steam Deck Verified games from 2026",
+      "url": "https://www.gamingonlinux.com/2026/12/check-out-some-of-the-highest-rated-steam-deck-verified-games-from-2026/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-16T08:04:58+00:00",
+      "publishedAt": "2026-12-16T13:07:56+00:00",
       "image": null
     },
     {
-      "title": "SteamOS 0.5.12 Beta for Steam Frame brings improved eye tracking accuracy/noise and latency",
-      "url": "https://www.gamingonlinux.com/2026/12/steamos-0-5-12-beta-for-steam-frame-brings-improved-eye-tracking-accuracy-noise-and-latency/",
+      "title": "Pick your faves from Fanatical's Indie Legends Bundle (Winter 2026) featuring Bomb Rush Cyberfunk",
+      "url": "https://www.gamingonlinux.com/2026/12/pick-your-faves-from-fanaticals-indie-legends-bundle-winter-2026-featuring-bomb-rush-cyberfunk/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-16T07:53:15+00:00",
+      "publishedAt": "2026-12-16T11:53:39+00:00",
       "image": null
     },
     {
-      "title": "CD Projekt Red says it's \"too early\" to say if The Witcher 4 will be on Switch 2",
-      "url": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-says-its-too-early-to-say-if-the-witcher-4-will-be-on-switch-2-but-we-want-our-releases-to-reach-the-broadest-possible-audiences/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-16T00:53:29+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/b8nyaGhHxxyrYLuenzgzej-1920-80.jpg"
-    },
-    {
-      "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
-      "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-15T23:32:02+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/cJ5UsnAyeCLjdYB4U2CWYb-1920-80.jpg"
-    },
-    {
-      "title": "JRPG dev Falcom cracks down on \"unofficial translations\"",
-      "url": "https://www.gamesradar.com/games/jrpg/jrpg-dev-falcom-cracks-down-on-unofficial-translations-telling-fans-to-quit-it-with-the-unauthorized-distribution-of-copyrighted-materials/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-15T23:28:28+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/VitZ6TXG8yQR57bcTdSAKA-1920-80.jpg"
-    },
-    {
-      "title": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
-      "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-15T22:25:04+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/dzJKLFTFmMGxzUcBukbegk-1920-80.jpg"
-    },
-    {
-      "title": "Analyst predicts Microsoft will \"kick off plans to spin off Xbox\" in 2027",
-      "url": "https://www.gamesradar.com/games/analyst-predicts-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-15T22:14:32+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/mm3HQX5Sh5mqbuZTgfGBsn-1920-80.jpg"
-    },
-    {
-      "title": "Splitgate co-founders explain their failed FPS launches and why they've laid off 90% of their studio",
-      "url": "https://www.gamesradar.com/games/fps/splitgate-co-founders-explain-their-four-failed-fps-launches-and-why-theyve-laid-off-90-percent-of-their-studio-we-are-really-proud-of-the-things-our-team-built-but-we-also-made-a-lot-of-mistakes/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-15T21:41:24+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/yGgkGMKigwfYCgKj897vMN-1920-80.jpg"
-    },
-    {
-      "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
-      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-15T20:18:58+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/AcdJAwhDDrMcgdCiMZLoN6-1920-80.jpg"
-    },
-    {
-      "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
-      "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-15T19:07:27+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg"
-    },
-    {
-      "title": "Garry's Mod successor s&box is now completely free to play",
-      "url": "https://www.gamingonlinux.com/2026/12/garrys-mod-successor-sandbox-is-now-free-to-play/",
+      "title": "Check out some fresh upcoming indie picks for 2027",
+      "url": "https://www.gamingonlinux.com/2026/12/check-out-some-fresh-upcoming-indie-picks-for-2027/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-15T16:56:12+00:00",
+      "publishedAt": "2026-12-16T11:33:04+00:00",
       "image": null
     }
   ]
