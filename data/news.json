@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:59:07.479858+00:00",
+  "updatedAt": "2026-12-16T08:37:38.048677+00:00",
   "sources": [
     "GamesRadar+",
     "PC Gamer",
@@ -8,87 +8,87 @@
   "unavailableSources": [],
   "articles": [
     {
-      "title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
-      "url": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-15T12:51:24+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/RVqptBPforzLT6hPADq5KD-1920-80.jpg"
-    },
-    {
-      "title": "Report says Lenovo's Legion Go Gen 2 will be getting Intel's top-of-the-line mobile chip, but there's a pricing-shaped elephant in the room",
-      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-15T12:37:35+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/Mtd9KE9GGKAYgcADYHEt2L-1920-80.jpg"
-    },
-    {
-      "title": "New PS5 update drops days after hackers apparently jailbroke the previous firmware",
-      "url": "https://www.gamesradar.com/hardware/new-ps5-update-drops-days-after-hackers-apparently-jailbroke-the-previous-firmware-amid-dwindling-motivation-to-keep-up-with-sonys-patches/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-15T12:18:26+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/ucFKdKDgXqBiraj5haUbDF-1920-80.jpg"
-    },
-    {
-      "title": "MicroProse announced Wide Dark, an ambitious single-player space sandbox",
-      "url": "https://www.gamingonlinux.com/2026/12/microprose-announced-wide-dark-an-ambitious-single-player-space-sandbox/",
+      "title": "Runescape for Linux gets an official Beta",
+      "url": "https://www.gamingonlinux.com/2026/12/runescape-for-linux-gets-an-official-beta/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-15T12:05:35+00:00",
+      "publishedAt": "2026-12-16T08:23:28+00:00",
       "image": null
     },
     {
-      "title": "JSAUX announces full shell-swap Joy-Con 2 kits with an ergonomic, translucent upgrade",
-      "url": "https://www.gamesradar.com/hardware/jsaux-announces-full-shell-swap-joy-con-2-kits-with-an-ergonomic-translucent-upgrade/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-15T12:00:14+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/MMZjddZ25sXHayiNHV2UJa-1920-80.jpg"
-    },
-    {
-      "title": "Like BG3 revived RPGs, Heroes of Might & Magic: Olden Era dev says \"the cycle begins anew\" with TBS",
-      "url": "https://www.gamesradar.com/games/strategy/after-baldurs-gate-3-and-clair-obscur-spiked-rpg-interest-heroes-of-might-and-magic-olden-era-lead-thinks-the-same-thing-is-happening-with-strategy-games-the-cycle-begins-anew/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-15T11:55:15+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/jVY8gq9xdwqUxJgD7bHyE4-1920-80.jpg"
-    },
-    {
-      "title": "Xbox app opens in under 2 seconds on PC and uses 70% less memory, leaving Epic and Steam in dust",
-      "url": "https://www.gamesradar.com/games/xbox-app-now-opens-in-under-2-seconds-on-pc-and-uses-70-percent-less-memory-leaving-both-epic-launcher-and-steam-in-the-dust/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-15T11:51:40+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/EaWCoiqfSPnESFFAHLUfr9-1920-80.jpg"
-    },
-    {
-      "title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-15T11:21:21+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/irLNNbGC9mEpQToqm3vq8T-1920-80.png"
-    },
-    {
-      "title": "Task Manager might have been telling you the wrong CPU speeds since last month, according to MS",
-      "url": "https://www.pcgamer.com/hardware/task-manager-might-have-been-telling-you-the-wrong-cpu-speeds-since-last-month-according-to-ms/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-15T11:17:08+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/sM9ZgtUVQf9UdK3jNxtbAA-1920-80.jpg"
-    },
-    {
-      "title": "We Need More GUTS is an amusing looking online co-op horror-comedy about taking a giant apart",
-      "url": "https://www.gamingonlinux.com/2026/12/we-need-more-guts-is-an-amusing-looking-online-co-op-horror-comedy-about-taking-a-giant-apart/",
+      "title": "Steam Replay 2026 is live giving you a yearly overview of your gaming",
+      "url": "https://www.gamingonlinux.com/2026/12/steam-replay-2026-is-live-giving-you-a-yearly-overview-of-your-gaming/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-15T09:54:18+00:00",
+      "publishedAt": "2026-12-16T08:04:58+00:00",
       "image": null
     },
     {
-      "title": "Deal with a cursed presence bleeding through VHS tapes in Shuttered: The Lost Tape",
-      "url": "https://www.gamingonlinux.com/2026/12/deal-with-a-cursed-presence-bleeding-through-vhs-tapes-in-shuttered-the-lost-tape/",
+      "title": "SteamOS 0.5.12 Beta for Steam Frame brings improved eye tracking accuracy/noise and latency",
+      "url": "https://www.gamingonlinux.com/2026/12/steamos-0-5-12-beta-for-steam-frame-brings-improved-eye-tracking-accuracy-noise-and-latency/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-15T09:35:40+00:00",
+      "publishedAt": "2026-12-16T07:53:15+00:00",
       "image": null
     },
     {
-      "title": "Stormin' About is a hilarious looking co-op game about storm chasing",
-      "url": "https://www.gamingonlinux.com/2026/12/stormin-about-is-a-hilarious-looking-co-op-game-about-storm-chasing/",
+      "title": "CD Projekt Red says it's \"too early\" to say if The Witcher 4 will be on Switch 2",
+      "url": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-says-its-too-early-to-say-if-the-witcher-4-will-be-on-switch-2-but-we-want-our-releases-to-reach-the-broadest-possible-audiences/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-16T00:53:29+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/b8nyaGhHxxyrYLuenzgzej-1920-80.jpg"
+    },
+    {
+      "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
+      "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-15T23:32:02+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/cJ5UsnAyeCLjdYB4U2CWYb-1920-80.jpg"
+    },
+    {
+      "title": "JRPG dev Falcom cracks down on \"unofficial translations\"",
+      "url": "https://www.gamesradar.com/games/jrpg/jrpg-dev-falcom-cracks-down-on-unofficial-translations-telling-fans-to-quit-it-with-the-unauthorized-distribution-of-copyrighted-materials/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-15T23:28:28+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/VitZ6TXG8yQR57bcTdSAKA-1920-80.jpg"
+    },
+    {
+      "title": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
+      "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-15T22:25:04+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/dzJKLFTFmMGxzUcBukbegk-1920-80.jpg"
+    },
+    {
+      "title": "Analyst predicts Microsoft will \"kick off plans to spin off Xbox\" in 2027",
+      "url": "https://www.gamesradar.com/games/analyst-predicts-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-15T22:14:32+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/mm3HQX5Sh5mqbuZTgfGBsn-1920-80.jpg"
+    },
+    {
+      "title": "Splitgate co-founders explain their failed FPS launches and why they've laid off 90% of their studio",
+      "url": "https://www.gamesradar.com/games/fps/splitgate-co-founders-explain-their-four-failed-fps-launches-and-why-theyve-laid-off-90-percent-of-their-studio-we-are-really-proud-of-the-things-our-team-built-but-we-also-made-a-lot-of-mistakes/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-15T21:41:24+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/yGgkGMKigwfYCgKj897vMN-1920-80.jpg"
+    },
+    {
+      "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
+      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-15T20:18:58+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/AcdJAwhDDrMcgdCiMZLoN6-1920-80.jpg"
+    },
+    {
+      "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
+      "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-15T19:07:27+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg"
+    },
+    {
+      "title": "Garry's Mod successor s&box is now completely free to play",
+      "url": "https://www.gamingonlinux.com/2026/12/garrys-mod-successor-sandbox-is-now-free-to-play/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-15T09:15:30+00:00",
+      "publishedAt": "2026-12-15T16:56:12+00:00",
       "image": null
     }
   ]
