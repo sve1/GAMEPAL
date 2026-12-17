@@ -1,67 +1,81 @@
 {
-  "updatedAt": "2026-12-17T13:11:27.524240+00:00",
+  "updatedAt": "2026-12-17T22:08:27.234187+00:00",
   "sources": [
-    "GamingOnLinux",
+    "PC Gamer",
     "GamesRadar+",
-    "PC Gamer"
+    "GamingOnLinux"
   ],
   "unavailableSources": [],
   "articles": [
     {
-      "title": "It’s not just you, some Windows updates are getting to 99% and failing this month",
-      "url": "https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-17T12:43:33+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/zyVbUadgdCMF66LuN3cMge-1920-80.jpg"
-    },
-    {
-      "title": "Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death",
-      "url": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-17T12:41:30+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/tZV9pWJmDPWcQTbL6fZ9f9-1920-80.jpg"
-    },
-    {
-      "title": "Microsoft says Edge saved 17.5 trillion MB of memory in 2026 thanks to its sleeping tabs feature, which I guess makes it some kind of RAM crisis hero",
-      "url": "https://www.pcgamer.com/software/browsers/microsoft-says-edge-saved-17-5-trillion-mb-of-memory-in-2026-thanks-to-its-sleeping-tabs-feature-which-i-guess-makes-it-some-kind-of-ram-crisis-hero/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-17T12:32:02+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/CxeZk2jeYfbHwQLU2fxnPJ-1920-80.jpg"
-    },
-    {
-      "title": "Matthew Mercer created Julian as his D&D character for Critical Role because he 'quickly realized we needed a sh*t-stirrer'",
-      "url": "https://www.pcgamer.com/movies-tv/matthew-mercer-created-julian-as-his-d-and-d-character-for-critical-role-because-he-quickly-realized-we-needed-a-sh-t-stirrer/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-17T12:29:58+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/NRoewByRjjN64ZrKBZqmrH-1920-80.png"
-    },
-    {
-      "title": "How to find a Golden Fox in GTA 6",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-golden-fox/",
+      "title": "Epic COO who said AI could make a game like GTA doubles down, says it would take \"3 to 4 months\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/epic-coo-who-said-ai-could-make-a-game-like-gta-doubles-down-in-2-000-word-post-my-bet-is-they-could-ship-a-large-single-player-open-world-game-in-3-to-4-months/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-17T12:13:06+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/vPE7YkjMtcX63uPzcAgCPB-1920-80.jpg"
+      "publishedAt": "2026-12-17T22:02:31+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/DjHygAvVxq5SRXiCL2bj3i-1920-80.jpg"
     },
     {
-      "title": "Path of Exile 2 fan wins race to get a 1.0 character to level 100 and sacrifice it",
-      "url": "https://www.gamesradar.com/games/action-rpg/after-4-days-path-of-exile-2-martyr-wins-race-to-get-a-1-0-character-to-level-100-and-sacrifice-them-so-everyone-else-in-the-rpg-gets-a-free-skill-point-legend-behavior/",
+      "title": "Grand Theft Auto made Hideo Kojima \"appreciate how amazing Western games were\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/grand-theft-auto-made-hideo-kojima-appreciate-how-amazing-western-games-were-but-he-couldnt-make-his-own-gta-because-my-programmers-would-get-furious-with-me/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-17T11:58:37+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/v9sMmG7w9nkb9jvfKRHoCi-1920-80.jpg"
+      "publishedAt": "2026-12-17T21:16:02+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/yyUJoub9jkmC3oUu8MAoBB-1920-80.jpg"
     },
     {
-      "title": "Clair Obscur: Expedition 33 devs' next RPG goes \"to the moon,\" fans theorize after The Game Awards",
-      "url": "https://www.gamesradar.com/games/rpg/clair-obscur-expedition-33-devs-next-rpg-will-take-us-to-the-moon-fans-theorize-after-yet-another-lunar-reference-at-the-game-awards-from-sandfall/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-17T11:30:17+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/2gUrTiLK3Q2X63EWeTgPpA-1920-80.jpg"
+      "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+      "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-17T21:04:26+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/Pqk6BtPGwLE966WgdENbad-1920-80.jpg"
     },
     {
-      "title": "All Sea of Sorrow DLC bosses in Silksong",
-      "url": "https://www.gamesradar.com/games/action/hollow-knight-silksong-sea-of-sorrow-bosses/",
+      "title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-17T21:02:52+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/3yhvmXABMTiUYvTKkm3X27-1920-80.jpg"
+    },
+    {
+      "title": "Onimusha: Way of the Sword director says \"if we do make another game\" it should keep \"core elements\"",
+      "url": "https://www.gamesradar.com/games/action/onimusha-way-of-the-sword-director-says-if-we-do-make-another-game-it-should-keep-the-core-elements-of-the-ip-but-build-some-new-experience-around-them/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-17T11:16:04+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/CRCjiyCnktJF8ik6ozECr6-1920-80.jpg"
+      "publishedAt": "2026-12-17T20:23:31+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/zSzRuGjaskTLUkU4kC38j-1920-80.jpg"
+    },
+    {
+      "title": "Sony CEO says there's no rush on PS6 because PS5 is selling \"very well\" despite \"price increases\"",
+      "url": "https://www.gamesradar.com/games/sony-ceo-says-theres-no-rush-on-ps6-because-ps5-is-selling-very-well-despite-price-increases/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-17T19:37:35+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/FXdYHT5rZvwaNRSkmmQBrQ-1920-80.jpg"
+    },
+    {
+      "title": "The first 10 GTA 6 mods we want when it comes to PC",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-17T19:28:13+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/GiHMgpjWfcavDaW57cSuHF-1920-80.jpg"
+    },
+    {
+      "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+      "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-17T18:14:30+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/hdSiuYBDAzk6Bo3VDpxYLD-1920-80.jpg"
+    },
+    {
+      "title": "The GOG Preservation Program expands with lots of classics like Krush Kill 'N Destroy Xtreme",
+      "url": "https://www.gamingonlinux.com/2026/12/the-gog-preservation-program-expands-with-lots-of-classics-like-krush-kill-n-destroy-xtreme/",
+      "source": "GamingOnLinux",
+      "publishedAt": "2026-12-17T15:34:40+00:00",
+      "image": null
+    },
+    {
+      "title": "Upgrading the Steam Machine to 2TB - surgery completed",
+      "url": "https://www.gamingonlinux.com/2026/12/upgrading-the-steam-machine-to-2tb-surgery-completed/",
+      "source": "GamingOnLinux",
+      "publishedAt": "2026-12-17T15:23:46+00:00",
+      "image": null
     },
     {
       "title": "Glory On Pluto is pure incremental space chaos with a new must-try demo and release date",
@@ -75,20 +89,6 @@
       "url": "https://www.gamingonlinux.com/2026/12/try-the-first-demo-for-neon-quarry-a-3d-block-breaker-incremental-game/",
       "source": "GamingOnLinux",
       "publishedAt": "2026-12-17T10:17:16+00:00",
-      "image": null
-    },
-    {
-      "title": "Squadron 42 gets a new trailer and June 2027 release date",
-      "url": "https://www.gamingonlinux.com/2026/12/squadron-42-gets-a-new-trailer-and-june-2027-release-date/",
-      "source": "GamingOnLinux",
-      "publishedAt": "2026-12-17T09:53:23+00:00",
-      "image": null
-    },
-    {
-      "title": "Steam Client Update improves Offline Mode, Steam Input, Big Picture Mode and lots of bug fixes",
-      "url": "https://www.gamingonlinux.com/2026/12/steam-client-update-improves-offline-mode-steam-input-big-picture-mode-and-lots-of-bug-fixes/",
-      "source": "GamingOnLinux",
-      "publishedAt": "2026-12-17T08:41:29+00:00",
       "image": null
     }
   ]
