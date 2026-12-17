@@ -1,94 +1,94 @@
 {
-  "updatedAt": "2026-12-17T05:56:39.480207+00:00",
+  "updatedAt": "2026-12-17T13:11:27.524240+00:00",
   "sources": [
-    "PC Gamer",
     "GamingOnLinux",
-    "GamesRadar+"
+    "GamesRadar+",
+    "PC Gamer"
   ],
   "unavailableSources": [],
   "articles": [
     {
-      "title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
-      "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
+      "title": "It’s not just you, some Windows updates are getting to 99% and failing this month",
+      "url": "https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-17T01:59:34+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/5uNkwGqXjukZ7npdorkcVS-1920-80.jpg"
+      "publishedAt": "2026-12-17T12:43:33+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/zyVbUadgdCMF66LuN3cMge-1920-80.jpg"
     },
     {
-      "title": "CD Projekt Red \"would have had to rewrite\" The Witcher 4's Aurelia if Lady Gaga didn't accept",
-      "url": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-would-have-had-to-rewrite-the-witcher-4s-aurelia-vanderhoff-if-lady-gaga-didnt-accept-because-the-villain-was-designed-around-her-persona/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-17T00:52:46+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/b8nyaGhHxxyrYLuenzgzej-1920-80.jpg"
-    },
-    {
-      "title": "Blood of Dawnwalker director says it's crucial \"to not go too much into the darkness\"",
-      "url": "https://www.gamesradar.com/games/rpg/blood-of-dawnwalker-director-says-the-key-to-making-vampire-games-that-dont-suck-is-to-not-go-too-much-into-the-darkness-many-players-are-afraid-of-the-horrors/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-17T00:11:47+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/H247pQoc3FW6iDNZASGXKR-1920-80.jpg"
-    },
-    {
-      "title": "Veteran Halo cinematic director returns to lead the FPS franchise's story",
-      "url": "https://www.gamesradar.com/games/halo/veteran-halo-cinematic-director-returns-to-lead-the-fps-franchises-story-these-characters-are-dear-to-my-heart-and-i-know-they-still-have-stories-to-tell/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-16T23:01:28+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/hV5dV5UVveC42GyPXAFYK6-1920-80.jpg"
-    },
-    {
-      "title": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
+      "title": "Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death",
+      "url": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-16T22:36:48+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/mKSTvCNL7Mw2NM3STTN6qY-1920-80.jpg"
+      "publishedAt": "2026-12-17T12:41:30+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/tZV9pWJmDPWcQTbL6fZ9f9-1920-80.jpg"
     },
     {
-      "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
-      "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+      "title": "Microsoft says Edge saved 17.5 trillion MB of memory in 2026 thanks to its sleeping tabs feature, which I guess makes it some kind of RAM crisis hero",
+      "url": "https://www.pcgamer.com/software/browsers/microsoft-says-edge-saved-17-5-trillion-mb-of-memory-in-2026-thanks-to-its-sleeping-tabs-feature-which-i-guess-makes-it-some-kind-of-ram-crisis-hero/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-16T22:24:36+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/SLGMFExnW498xQC6pKYE6L-1920-80.jpg"
+      "publishedAt": "2026-12-17T12:32:02+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/CxeZk2jeYfbHwQLU2fxnPJ-1920-80.jpg"
     },
     {
-      "title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
-      "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
+      "title": "Matthew Mercer created Julian as his D&D character for Critical Role because he 'quickly realized we needed a sh*t-stirrer'",
+      "url": "https://www.pcgamer.com/movies-tv/matthew-mercer-created-julian-as-his-d-and-d-character-for-critical-role-because-he-quickly-realized-we-needed-a-sh-t-stirrer/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-16T21:05:07+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/3D7hAimEwyabT6uhmQv4CZ-1920-80.jpg"
+      "publishedAt": "2026-12-17T12:29:58+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/NRoewByRjjN64ZrKBZqmrH-1920-80.png"
     },
     {
-      "title": "Silent Hill: Townfall's Jon McKellan on nailing 'that town' in a whole new way and painting the familiar \"in a different light\"",
-      "url": "https://www.gamesradar.com/games/silent-hill/silent-hill-townfalls-jon-mckellan-on-nailing-that-town-in-a-whole-new-way-and-painting-the-familiar-in-a-different-light/",
+      "title": "How to find a Golden Fox in GTA 6",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-golden-fox/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-16T21:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/rAMvL9bdo5ZueahMPXoUE-1920-80.jpg"
+      "publishedAt": "2026-12-17T12:13:06+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/vPE7YkjMtcX63uPzcAgCPB-1920-80.jpg"
     },
     {
-      "title": "Electronic Arts to merge with Saudi Arabia's Savvy Games Group as Savvy Entertainment",
-      "url": "https://www.gamingonlinux.com/2026/12/electronic-arts-to-merge-with-saudi-arabias-savvy-games-group-as-savvy-entertainment/",
+      "title": "Path of Exile 2 fan wins race to get a 1.0 character to level 100 and sacrifice it",
+      "url": "https://www.gamesradar.com/games/action-rpg/after-4-days-path-of-exile-2-martyr-wins-race-to-get-a-1-0-character-to-level-100-and-sacrifice-them-so-everyone-else-in-the-rpg-gets-a-free-skill-point-legend-behavior/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-17T11:58:37+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/v9sMmG7w9nkb9jvfKRHoCi-1920-80.jpg"
+    },
+    {
+      "title": "Clair Obscur: Expedition 33 devs' next RPG goes \"to the moon,\" fans theorize after The Game Awards",
+      "url": "https://www.gamesradar.com/games/rpg/clair-obscur-expedition-33-devs-next-rpg-will-take-us-to-the-moon-fans-theorize-after-yet-another-lunar-reference-at-the-game-awards-from-sandfall/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-17T11:30:17+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/2gUrTiLK3Q2X63EWeTgPpA-1920-80.jpg"
+    },
+    {
+      "title": "All Sea of Sorrow DLC bosses in Silksong",
+      "url": "https://www.gamesradar.com/games/action/hollow-knight-silksong-sea-of-sorrow-bosses/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-17T11:16:04+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/CRCjiyCnktJF8ik6ozECr6-1920-80.jpg"
+    },
+    {
+      "title": "Glory On Pluto is pure incremental space chaos with a new must-try demo and release date",
+      "url": "https://www.gamingonlinux.com/2026/12/glory-on-pluto-is-pure-incremental-space-chaos-with-a-new-must-try-demo-and-release-date/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-16T15:30:34+00:00",
+      "publishedAt": "2026-12-17T10:53:50+00:00",
       "image": null
     },
     {
-      "title": "Check out some of the highest rated Steam Deck Verified games from 2026",
-      "url": "https://www.gamingonlinux.com/2026/12/check-out-some-of-the-highest-rated-steam-deck-verified-games-from-2026/",
+      "title": "Try the first demo for Neon Quarry, a 3D block breaker incremental game",
+      "url": "https://www.gamingonlinux.com/2026/12/try-the-first-demo-for-neon-quarry-a-3d-block-breaker-incremental-game/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-16T13:07:56+00:00",
+      "publishedAt": "2026-12-17T10:17:16+00:00",
       "image": null
     },
     {
-      "title": "Pick your faves from Fanatical's Indie Legends Bundle (Winter 2026) featuring Bomb Rush Cyberfunk",
-      "url": "https://www.gamingonlinux.com/2026/12/pick-your-faves-from-fanaticals-indie-legends-bundle-winter-2026-featuring-bomb-rush-cyberfunk/",
+      "title": "Squadron 42 gets a new trailer and June 2027 release date",
+      "url": "https://www.gamingonlinux.com/2026/12/squadron-42-gets-a-new-trailer-and-june-2027-release-date/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-16T11:53:39+00:00",
+      "publishedAt": "2026-12-17T09:53:23+00:00",
       "image": null
     },
     {
-      "title": "Check out some fresh upcoming indie picks for 2027",
-      "url": "https://www.gamingonlinux.com/2026/12/check-out-some-fresh-upcoming-indie-picks-for-2027/",
+      "title": "Steam Client Update improves Offline Mode, Steam Input, Big Picture Mode and lots of bug fixes",
+      "url": "https://www.gamingonlinux.com/2026/12/steam-client-update-improves-offline-mode-steam-input-big-picture-mode-and-lots-of-bug-fixes/",
       "source": "GamingOnLinux",
-      "publishedAt": "2026-12-16T11:33:04+00:00",
+      "publishedAt": "2026-12-17T08:41:29+00:00",
       "image": null
     }
   ]
