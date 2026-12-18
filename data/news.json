@@ -1,67 +1,74 @@
 {
-  "updatedAt": "2026-12-18T12:52:23.952162+00:00",
+  "updatedAt": "2026-12-18T22:02:02.671044+00:00",
   "sources": [
     "GamesRadar+",
-    "PC Gamer",
-    "GamingOnLinux"
+    "GamingOnLinux",
+    "PC Gamer"
   ],
   "unavailableSources": [],
   "articles": [
     {
-      "title": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
-      "url": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-18T12:39:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/bV3F7nx2W39gwhYQHBNvCi-1920-80.jpg"
-    },
-    {
-      "title": "Konami shuts online store down as it investigates security breach potentially leaking PC games",
-      "url": "https://www.gamesradar.com/games/konami-shuts-online-store-down-as-the-metal-gear-and-silent-hill-maker-investigates-security-breach-potentially-leaking-pc-games-and-over-2-million-accounts-in-japan/",
+      "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/hacker-turns-gta-6s-in-game-console-into-a-real-ps2-emulator-so-jason-can-play-grand-theft-auto-vice-city-stories/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-18T12:01:10+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/n77vkrofRKhpHuApDBWaSX-1920-80.jpg"
+      "publishedAt": "2026-12-18T21:17:19+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/4h7yFHUnFmZ9dYBmpQEMyP-1920-80.jpg"
     },
     {
-      "title": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
-      "url": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-18T11:45:34+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/LnT9tbYmZsbNZDbixM2ecF-1920-80.jpg"
-    },
-    {
-      "title": "Heroes of Might and Magic: Olden Era adds dragons, classic maps, new cinematics, and so much more",
-      "url": "https://www.gamesradar.com/games/strategy/heroes-of-might-and-magic-olden-eras-latest-update-adds-4-more-of-its-most-powerful-unit-type-classic-maps-new-cinematics-and-so-much-more/",
+      "title": "Fields of Mistria is still the best farming simulator since Stardew Valley",
+      "url": "https://www.gamesradar.com/games/simulation/fields-of-mistria-is-still-the-best-farming-simulator-since-stardew-valley/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-18T11:37:14+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/9HF25eRhJN96KXgMf3KepP-1920-80.jpg"
+      "publishedAt": "2026-12-18T21:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/uL7iS947Bv34Epdto3vsuk-1920-80.jpg"
     },
     {
-      "title": "Rand Miller, creator of Myst, is retiring from Cyan Worlds",
-      "url": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
+      "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
+      "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-18T11:33:20+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/huj3bmg98bbtawEbyaFioM-1920-80.jpg"
+      "publishedAt": "2026-12-18T20:04:21+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-1920-80.png"
     },
     {
-      "title": "Path of Exile 2 devs smash hotfix button within hours of players finding hilariously simple invincibility build",
-      "url": "https://www.gamesradar.com/games/action-rpg/grinding-gear-games-smashes-path-of-exile-2-hotfix-button-within-hours-of-players-discovering-hilariously-simple-invincibility-build/",
+      "title": "Capcom doesn't want you to wait so long for the next Onimusha: \"Hopefully it won't take another 20 years\"",
+      "url": "https://www.gamesradar.com/games/action/capcom-doesnt-want-you-to-wait-so-long-for-the-next-onimusha-hopefully-it-wont-take-another-20-years/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-18T11:31:23+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/roqCkW6y6ZNKt2kL2dfpei-1920-80.jpg"
+      "publishedAt": "2026-12-18T20:01:59+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/w5pgQTBQE4F4CrSPzqk8pV-1920-80.jpg"
     },
     {
-      "title": "Epic admits \"we messed something up\" as Palworld is pulled from store, canceling Fortnite crossover",
-      "url": "https://www.gamesradar.com/games/fortnite/epic-admits-we-messed-something-up-as-palworld-is-pulled-from-store-3-days-after-launch-canceling-fortnite-crossover-last-minute-in-the-process/",
+      "title": "Players stunned as \"no wish\" Genshin Impact fan cashes in 6 years of grinding: 730,000 Primogems",
+      "url": "https://www.gamesradar.com/games/open-world/players-stunned-as-no-wish-genshin-impact-fan-cashes-in-6-years-of-grinding-uncorking-730-000-primogems-to-pull-cryo-archon-anastasya/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-18T11:20:34+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/7maZGTkbtbJXnmxUx2qUo8-1920-80.jpg"
+      "publishedAt": "2026-12-18T19:03:05+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/xBxev6fuVXaws4N7eXaz7U-1920-80.jpg"
     },
     {
-      "title": "A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play",
-      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/",
+      "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+      "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-18T11:08:45+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/THJSoi9B2op3Sv7eyzD5So-1920-80.jpg"
+      "publishedAt": "2026-12-18T18:10:17+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZrV4Hm6F2BXLbVX54J3eTh-1920-80.jpg"
+    },
+    {
+      "title": "The spirit of '90s FMV games is alive and well in China",
+      "url": "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-18T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/e5kGYLNfAdHqnL3Np8wGti-1920-80.jpg"
+    },
+    {
+      "title": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring",
+      "url": "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-18T17:51:53+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/V4kpESS872qtsd8W3EuPgk-1920-80.jpg"
+    },
+    {
+      "title": "Linux Mint 27 \"Adrien\" released with full Wayland support",
+      "url": "https://www.gamingonlinux.com/2026/12/linux-mint-27-adrien-released-with-full-wayland-support/",
+      "source": "GamingOnLinux",
+      "publishedAt": "2026-12-18T13:18:14+00:00",
+      "image": null
     },
     {
       "title": "Vampire Survivors \"Final Update\" DLC Terraria collab announced with another free update out now",
@@ -82,13 +89,6 @@
       "url": "https://www.gamingonlinux.com/2026/12/company-of-heroes-definitive-edition-set-for-launch-on-february-11-2027/",
       "source": "GamingOnLinux",
       "publishedAt": "2026-12-18T10:04:45+00:00",
-      "image": null
-    },
-    {
-      "title": "Paradox Interactive devs are being forced into using generative AI",
-      "url": "https://www.gamingonlinux.com/2026/12/paradox-interactive-devs-are-being-forced-into-using-generative-ai/",
-      "source": "GamingOnLinux",
-      "publishedAt": "2026-12-18T09:56:25+00:00",
       "image": null
     }
   ]
