@@ -1,25 +1,53 @@
 {
-  "updatedAt": "2026-12-18T22:02:02.671044+00:00",
+  "updatedAt": "2026-12-19T05:17:37.057671+00:00",
   "sources": [
     "GamesRadar+",
-    "GamingOnLinux",
-    "PC Gamer"
+    "PC Gamer",
+    "GamingOnLinux"
   ],
   "unavailableSources": [],
   "articles": [
+    {
+      "title": "\"Warframe had its best financial year of all time,\" says creative director Rebecca Ford",
+      "url": "https://www.gamesradar.com/games/third-person-shooter/warframe-had-its-best-financial-year-of-all-time-says-creative-director-rebecca-ford-who-acknowledges-valid-critiques-going-into-2027/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-19T00:58:12+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/xeH5WwREN8xQuvEgGJcxV9-1920-80.jpg"
+    },
+    {
+      "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+      "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-19T00:11:02+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/MBQUAycfyNooo2Z33Gfk2H-1920-80.jpg"
+    },
+    {
+      "title": "Valve won't let Steam devs set up alternatives to the Next Fest it canceled amid flood of AI slop",
+      "url": "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-18T23:22:24+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/Akh2QCcXR3ysWNXUPDdn2g-1920-80.jpg"
+    },
+    {
+      "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
+      "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-18T22:18:01+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/rb6dXdQqbw9PMGNwL5V5ha-1920-80.jpg"
+    },
+    {
+      "title": "Vampire Survivors dev shadow drops an N64-style party game that's free through the weekend",
+      "url": "https://www.gamesradar.com/games/fighting/vampire-survivors-dev-shadow-drops-an-n64-style-party-game-thats-free-through-the-weekend/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-18T22:00:24+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/poMCa5demJnJjFkZePFpWS-1920-80.jpg"
+    },
     {
       "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/hacker-turns-gta-6s-in-game-console-into-a-real-ps2-emulator-so-jason-can-play-grand-theft-auto-vice-city-stories/",
       "source": "GamesRadar+",
       "publishedAt": "2026-12-18T21:17:19+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/4h7yFHUnFmZ9dYBmpQEMyP-1920-80.jpg"
-    },
-    {
-      "title": "Fields of Mistria is still the best farming simulator since Stardew Valley",
-      "url": "https://www.gamesradar.com/games/simulation/fields-of-mistria-is-still-the-best-farming-simulator-since-stardew-valley/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-18T21:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/uL7iS947Bv34Epdto3vsuk-1920-80.jpg"
     },
     {
       "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
@@ -29,39 +57,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-1920-80.png"
     },
     {
-      "title": "Capcom doesn't want you to wait so long for the next Onimusha: \"Hopefully it won't take another 20 years\"",
-      "url": "https://www.gamesradar.com/games/action/capcom-doesnt-want-you-to-wait-so-long-for-the-next-onimusha-hopefully-it-wont-take-another-20-years/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-18T20:01:59+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/w5pgQTBQE4F4CrSPzqk8pV-1920-80.jpg"
-    },
-    {
-      "title": "Players stunned as \"no wish\" Genshin Impact fan cashes in 6 years of grinding: 730,000 Primogems",
-      "url": "https://www.gamesradar.com/games/open-world/players-stunned-as-no-wish-genshin-impact-fan-cashes-in-6-years-of-grinding-uncorking-730-000-primogems-to-pull-cryo-archon-anastasya/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-18T19:03:05+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/xBxev6fuVXaws4N7eXaz7U-1920-80.jpg"
-    },
-    {
       "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
       "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
       "source": "PC Gamer",
       "publishedAt": "2026-12-18T18:10:17+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/ZrV4Hm6F2BXLbVX54J3eTh-1920-80.jpg"
-    },
-    {
-      "title": "The spirit of '90s FMV games is alive and well in China",
-      "url": "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-18T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/e5kGYLNfAdHqnL3Np8wGti-1920-80.jpg"
-    },
-    {
-      "title": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring",
-      "url": "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-18T17:51:53+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/V4kpESS872qtsd8W3EuPgk-1920-80.jpg"
     },
     {
       "title": "Linux Mint 27 \"Adrien\" released with full Wayland support",
