@@ -1,25 +1,67 @@
 {
-  "updatedAt": "2026-12-19T12:15:52.573841+00:00",
+  "updatedAt": "2026-12-19T17:11:52.076798+00:00",
   "sources": [
+    "GamingOnLinux",
     "GamesRadar+",
-    "PC Gamer",
-    "GamingOnLinux"
+    "PC Gamer"
   ],
   "unavailableSources": [],
   "articles": [
     {
-      "title": "Halo is being turned into a film, while Warcraft is getting a series from the Fallout producers",
-      "url": "https://www.gamesradar.com/games/halo/xbox-and-skydance-sign-a-deal-to-finally-turn-halo-into-a-movie-and-warcraft-into-a-series-from-the-producers-of-the-fallout-show/",
+      "title": "Resident Evil's Shinji Mikami loved GTA 3 so much he \"begged\" Capcom to localize it for Japan",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/resident-evil-creator-shinji-mikami-loved-gta-3-so-much-he-begged-capcoms-president-to-localize-it-for-japan/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-19T12:10:05+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/W7jzFeUuRH8HgnHh3Byw5m-1920-80.jpg"
+      "publishedAt": "2026-12-19T17:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/CnJWdbuUXW9R6KxFBXdNef-1920-80.jpg"
     },
     {
-      "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
-      "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+      "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
+      "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-19T11:00:27+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/UEAAbV2C5EhTD7AMrgpUm6-1920-80.jpg"
+      "publishedAt": "2026-12-19T17:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/DcXuqGA5nFsLVHWEtHP64d-1920-80.jpg"
+    },
+    {
+      "title": "Yakuza boss is \"sorry\" for saying he doesn't care if female Like A Dragon fans drop the series",
+      "url": "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-19T16:04:40+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/KNoR7tY2aBY46ABM2PbVKf-1920-80.jpg"
+    },
+    {
+      "title": "My Christmas list of dream MMOs that'll probably never happen",
+      "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-19T16:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/EVkB5bdXGWYEYkPVhjEBvd-1920-80.png"
+    },
+    {
+      "title": "Xbox's Forza Horizon 6 and Fable are two of the most pre-ordered games on PS5",
+      "url": "https://www.gamesradar.com/games/forza-horizon/xboxs-forza-horizon-6-and-fable-are-two-of-the-most-pre-ordered-games-on-ps5-and-one-analyst-says-there-might-be-no-going-back-to-console-exclusivity-after/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-19T13:53:18+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/mWKmDJbSyUJu2hq6nZ9Fw5-1920-80.jpg"
+    },
+    {
+      "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+      "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-19T13:52:23+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/AboqE2UJ2ybU9QWLZ2za6W-1920-80.jpg"
+    },
+    {
+      "title": "The Witcher 4 will tease future Witcher games, CD Projekt Red says",
+      "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-will-tease-future-witcher-games-cd-projekt-red-says-but-you-might-not-realize-when-you-see-it/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-19T13:00:53+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/GBWUJEEqSPkCAGvUb4ekqK-1920-80.jpg"
+    },
+    {
+      "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+      "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-19T12:16:41+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg"
     },
     {
       "title": "Humble's Handheld Verified Collection has a nice selection of games to grab",
@@ -27,48 +69,6 @@
       "source": "GamingOnLinux",
       "publishedAt": "2026-12-19T08:27:21+00:00",
       "image": null
-    },
-    {
-      "title": "\"Warframe had its best financial year of all time,\" says creative director Rebecca Ford",
-      "url": "https://www.gamesradar.com/games/third-person-shooter/warframe-had-its-best-financial-year-of-all-time-says-creative-director-rebecca-ford-who-acknowledges-valid-critiques-going-into-2027/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-19T00:58:12+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/xeH5WwREN8xQuvEgGJcxV9-1920-80.jpg"
-    },
-    {
-      "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
-      "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-19T00:11:02+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/MBQUAycfyNooo2Z33Gfk2H-1920-80.jpg"
-    },
-    {
-      "title": "Valve won't let Steam devs set up alternatives to the Next Fest it canceled amid flood of AI slop",
-      "url": "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-18T23:22:24+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/Akh2QCcXR3ysWNXUPDdn2g-1920-80.jpg"
-    },
-    {
-      "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
-      "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-18T22:18:01+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/rb6dXdQqbw9PMGNwL5V5ha-1920-80.jpg"
-    },
-    {
-      "title": "Vampire Survivors dev shadow drops an N64-style party game that's free through the weekend",
-      "url": "https://www.gamesradar.com/games/fighting/vampire-survivors-dev-shadow-drops-an-n64-style-party-game-thats-free-through-the-weekend/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-18T22:00:24+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/poMCa5demJnJjFkZePFpWS-1920-80.jpg"
-    },
-    {
-      "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-      "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-18T20:04:21+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-1920-80.png"
     },
     {
       "title": "Linux Mint 27 \"Adrien\" released with full Wayland support",
