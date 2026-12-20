@@ -1,67 +1,67 @@
 {
-  "updatedAt": "2026-12-20T12:24:21.739962+00:00",
+  "updatedAt": "2026-12-20T21:39:28.185854+00:00",
   "sources": [
-    "GamesRadar+",
     "GamingOnLinux",
+    "GamesRadar+",
     "PC Gamer"
   ],
   "unavailableSources": [],
   "articles": [
     {
-      "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+      "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+      "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-20T11:09:28+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/Ezff6eq7GdhApmB5Dax2Zi-1920-80.jpg"
+      "publishedAt": "2026-12-20T21:27:12+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/39RV38Swd4km7KFgto3EUE-1920-80.jpg"
     },
     {
-      "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
-      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+      "title": "For Nioh 3, Team Ninja set out to \"heighten the tension\" of its bloody action by ensuring \"game over has meaning\"",
+      "url": "https://www.gamesradar.com/games/action-rpg/for-nioh-3-team-ninja-set-out-to-heighten-the-tension-of-its-bloody-action-by-ensuring-game-over-has-meaning/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-20T21:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/2vFL5GU2NYU38k3WL94B85-1920-80.jpg"
+    },
+    {
+      "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+      "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-20T00:19:38+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/xE4qHnPRsmChr5v7Hgmd9n-1920-80.jpg"
+      "publishedAt": "2026-12-20T20:41:10+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/Bz7gG8oyZmS4gMcAf5CTTF-1920-80.jpg"
     },
     {
-      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+      "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-19T22:50:57+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/cQ6vjk2kxQg9PjYKnYoLVV-1920-80.jpg"
+      "publishedAt": "2026-12-20T19:59:36+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8-1920-80.jpg"
     },
     {
-      "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
-      "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+      "title": "Final Fantasy 10 devs aimed to \"create the culminations of the single-player RPG experience\"",
+      "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-10-devs-aimed-to-create-the-culminations-of-the-single-player-rpg-experience-while-the-industry-believed-everything-is-going-to-be-online-from-here-on-out/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-20T18:50:35+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/y5zwukCe7nR6nV3X4ZZtcF-1920-80.jpg"
+    },
+    {
+      "title": "Star Wars: Knights of the Old Republic Remake also takes notes from KOTOR 2, not just the OG RPG",
+      "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-20T18:02:48+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/gMdfbyk78K2Q5vKDxqYSwX-1920-80.jpg"
+    },
+    {
+      "title": "Tomodachi Life: Living the Dream is my friendslop game of the year, even without multiplayer",
+      "url": "https://www.gamesradar.com/games/simulation/tomodachi-life-living-the-dream-is-my-friendslop-game-of-the-year-even-without-multiplayer/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-20T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/PSpSZwaMJZLmfdbHyjXqSE-1920-80.jpg"
+    },
+    {
+      "title": "The Witcher review (2007)",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-19T22:41:42+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/MMKtGTRMH4GYhxPut6LeF4-1920-80.jpg"
-    },
-    {
-      "title": "\"I've played a lot of sweethearts in my time\": Saros lead Rahul Kohli on starring as its flawed protagonist",
-      "url": "https://www.gamesradar.com/games/roguelike/ive-played-a-lot-of-sweethearts-in-my-time-saros-lead-rahul-kohli-on-starring-as-its-flawed-protagonist/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-19T21:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/hHp8kURCt3gSSuVAaB2ymH-1920-80.jpg"
-    },
-    {
-      "title": "\"The player has to feel some friction for it to be meaningful\": How the devs of Saros learned from Returnal in creating the ruthless world of Carcosa",
-      "url": "https://www.gamesradar.com/games/roguelike/the-player-has-to-feel-some-friction-for-it-to-be-meaningful-how-the-devs-of-saros-learned-from-returnal-in-creating-the-ruthless-world-of-carcosa/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-19T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/Mp4nHyGNt5v4QPBDzPvnoS-1920-80.jpg"
-    },
-    {
-      "title": "Resident Evil's Shinji Mikami loved GTA 3 so much he \"begged\" Capcom to localize it for Japan",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/resident-evil-creator-shinji-mikami-loved-gta-3-so-much-he-begged-capcoms-president-to-localize-it-for-japan/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-19T17:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/CnJWdbuUXW9R6KxFBXdNef-1920-80.jpg"
-    },
-    {
-      "title": "Yakuza boss is \"sorry\" for saying he doesn't care if female Like A Dragon fans drop the series",
-      "url": "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-19T16:04:40+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/KNoR7tY2aBY46ABM2PbVKf-1920-80.jpg"
+      "publishedAt": "2026-12-20T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/HJErskwbKEc8e6RrTBRmcH-1920-80.jpg"
     },
     {
       "title": "Humble's Handheld Verified Collection has a nice selection of games to grab",
