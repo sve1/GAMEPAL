@@ -1,18 +1,67 @@
 {
-  "updatedAt": "2026-12-21T15:30:00.069015+00:00",
+  "updatedAt": "2026-12-22T00:40:15.746723+00:00",
   "sources": [
-    "GamesRadar+",
     "PC Gamer",
+    "GamesRadar+",
     "GamingOnLinux"
   ],
   "unavailableSources": [],
   "articles": [
     {
-      "title": "With $250 off, this is the 32 GB RX 9070 GRE gaming PC I’d try to squeeze into a stocking this Christmas",
-      "url": "https://www.pcgamer.com/hardware/gaming-pcs/with-usd250-off-this-is-the-32-gb-rx-9070-gre-gaming-pc-id-try-to-squeeze-into-a-stocking-this-christmas/",
+      "title": "The Half-Life 3 subreddit has gone feral",
+      "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-21T15:24:19+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/GDhG3iZavkMam5RYkHoo5a-1920-80.jpg"
+      "publishedAt": "2026-12-21T23:55:03+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/prm6jtF2SJvdAsXF59cJp-1920-80.png"
+    },
+    {
+      "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
+      "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-21T22:16:23+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/cWLUpPUGjpr98xYxK9yyTR-1920-80.jpg"
+    },
+    {
+      "title": "Bungie chief teases \"forever home for Guardians beyond Destiny 2,\" reports surprising Marathon boost",
+      "url": "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-21T21:44:47+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/NYDrLbwGCaKmtKTvRuwqD-1920-80.jpg"
+    },
+    {
+      "title": "I'm a JRPG sicko, and Fire Emblem: Fortune's Weave is the most unfathomably large game I've played",
+      "url": "https://www.gamesradar.com/games/rpg/im-a-jrpg-sicko-and-fire-emblem-fortunes-weave-is-the-most-unfathomably-large-game-ive-ever-played/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-21T21:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/Mp3L5FxFJK9ShELwyXy3eY-1920-80.jpg"
+    },
+    {
+      "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
+      "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-21T20:37:14+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg"
+    },
+    {
+      "title": "A year full of AI, layoffs, and closures hasn't snuffed out the fire at the heart of PC gaming",
+      "url": "https://www.gamesradar.com/games/a-year-full-of-ai-layoffs-and-closures-hasnt-snuffed-out-the-fire-at-the-heart-of-pc-gaming/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-21T19:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/hPfRfh3gwaUZJyBqvG87f-1920-80.jpg"
+    },
+    {
+      "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-21T18:59:40+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/XB7J2RrfYJaiqKM3nj5Zz9-1920-80.jpg"
+    },
+    {
+      "title": "\"Palworld fans want so much more content that they just want a new game at this point,\" lead says",
+      "url": "https://www.gamesradar.com/games/survival/palworld-fans-want-so-much-more-content-that-they-just-want-a-new-game-at-this-point-lead-says-and-pocketpair-is-thinking-about-our-next-big-thing/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-21T18:45:20+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/dLzVdrYHrfsZqiM5xJDJ73-1920-80.jpg"
     },
     {
       "title": "Save on VR titles for your Steam Frame with this new Fanatical bundle",
@@ -20,55 +69,6 @@
       "source": "GamingOnLinux",
       "publishedAt": "2026-12-21T15:07:03+00:00",
       "image": null
-    },
-    {
-      "title": "SSX Tricky meets Jet Set Radio in this free demo snowboarder that has me vibing with its Y2K style and boppy soundtrack",
-      "url": "https://www.gamesradar.com/games/racing/hyperyuki-snowboard-syndicate-preview-ssx-tricky-meets-jet-set-radio/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-21T15:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/tjM2Bf4QXFReXd7E5tUmRF-1920-80.jpg"
-    },
-    {
-      "title": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-21T14:19:41+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/zX9CCwohK6oFiogSrwVFyQ-1920-80.png"
-    },
-    {
-      "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
-      "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-21T14:17:21+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/WRNjUyY6npkxtZDXyNy9hg-1920-80.jpg"
-    },
-    {
-      "title": "How to get a perfect run in the VCIA Takedown in GTA 6",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vcia-takedown/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-21T14:05:51+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/FLaPFevmcJErrd5x7opCcS-1920-80.jpg"
-    },
-    {
-      "title": "Months after Destiny 2's final content update, Destiny: Rising is shutting down",
-      "url": "https://www.gamesradar.com/games/destiny/months-after-destiny-2s-final-content-update-destiny-rising-is-shutting-down-and-is-already-impossible-for-new-users-to-play/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-21T13:05:45+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/KSmNuDbfp3LBbpYJy3mGaN-1920-80.jpg"
-    },
-    {
-      "title": "GameSir confirms its first controller with four back buttons is coming next year",
-      "url": "https://www.gamesradar.com/hardware/gaming-controllers/gamesir-confirms-its-first-controller-with-four-back-buttons-is-coming-next-year/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-21T12:59:08+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/pkWc2UGGMtzmTjqYoRV93W-1920-80.jpg"
-    },
-    {
-      "title": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
-      "url": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-21T12:27:40+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/FrXJGhRV8MJ3hF8o7JPrYi-1920-80.jpg"
     },
     {
       "title": "First-person mystery adventure Dimhaven - The Lost Source gets a free Extended Edition",
