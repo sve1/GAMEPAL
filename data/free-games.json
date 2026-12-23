@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:53:30.186334+00:00",
+  "updatedAt": "2026-12-23T23:00:18.560246+00:00",
   "source": "FreeToGame",
   "url": "https://www.freetogame.com/api-doc",
   "games": [
@@ -262,6 +262,19 @@
       "developer": "Gaijin Entertainment",
       "release_date": "2013-08-15",
       "freetogame_profile_url": "https://www.freetogame.com/war-thunder"
+    },
+    {
+      "id": 659,
+      "title": "UFL",
+      "thumbnail": "https://www.freetogame.com/g/659/thumbnail.jpg",
+      "short_description": "A free-to-play football game featuring online PvP and couch co-op.",
+      "game_url": "https://www.freetogame.com/open/ufl",
+      "genre": "Sports",
+      "platform": "PC (Windows)",
+      "publisher": "XTEN Limited",
+      "developer": "XTEN Limited",
+      "release_date": "2026-12-05",
+      "freetogame_profile_url": "https://www.freetogame.com/ufl"
     },
     {
       "id": 652,

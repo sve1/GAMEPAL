@@ -1,60 +1,67 @@
 {
-  "updatedAt": "2026-12-23T13:53:30.186334+00:00",
+  "updatedAt": "2026-12-23T23:00:18.560246+00:00",
   "sources": [
-    "GamingOnLinux",
+    "GamesRadar+",
     "PC Gamer",
-    "GamesRadar+"
+    "GamingOnLinux"
   ],
   "unavailableSources": [],
   "articles": [
     {
-      "title": "Shigeru Miyamoto thought it'd be \"a waste\" not to reuse Ocarina of Time's assets, says Zelda lead",
-      "url": "https://www.gamesradar.com/games/the-legend-of-zelda/shigeru-miyamoto-thought-itd-be-a-waste-not-to-reuse-ocarina-of-times-assets-zelda-lead-says-and-making-majoras-mask-in-1-year-had-a-profoundly-positive-influence-on-his-work/",
+      "title": "Survival games are in their \"third generation,\" Palworld lead says, predicting \"soft-MMO\" co-op wave",
+      "url": "https://www.gamesradar.com/games/survival/survival-games-are-in-their-third-generation-palworld-lead-says-and-games-like-light-no-fire-could-head-a-soft-mmo-co-op-wave/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-23T13:00:40+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/xBuxKDeCYB2pSgNpjTQcCD-1920-80.jpg"
+      "publishedAt": "2026-12-23T22:38:05+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/4RsG2jnuEHkDATLMFKwYQW-1920-80.jpg"
     },
     {
-      "title": "After 6 years of silence, Project G.G. development has been paused at PlatinumGames",
-      "url": "https://www.gamesradar.com/games/action/after-6-years-of-silence-development-has-been-paused-on-devil-may-cry-creator-hideki-kamiyas-final-project-at-platinumgames-but-devs-say-never-say-never-on-its-completion/",
+      "title": "Steam review study finds players reject gen AI that misses \"what players need\"",
+      "url": "https://www.gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-23T12:30:56+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/weQcrYxfJjtSJTdqL3g93K-1920-80.png"
+      "publishedAt": "2026-12-23T21:24:05+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/e9BjePmSgrZEco3CobRWCU-1920-80.jpg"
     },
     {
-      "title": "Silksong's new DLC Steelslayer is coming in 2027, bringing an enemy we've been waiting 9 years for",
-      "url": "https://www.gamesradar.com/games/action/hollow-knight-silksongs-second-dlc-steelslayer-is-coming-next-year-and-it-includes-an-enemy-fans-have-been-waiting-9-years-for/",
+      "title": "How is Capcom releasing so many hit games? Pragmata producer shares one secret weapon",
+      "url": "https://www.gamesradar.com/games/action/how-is-capcom-releasing-so-many-hit-games-pragmata-producer-says-one-secret-weapon-is-one-of-the-most-underrated-parts-of-game-dev/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-23T11:27:32+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/BgGYpgTpKTAvTFvaMGumCL-1920-80.jpg"
+      "publishedAt": "2026-12-23T21:14:27+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/JChzaEzwGCxm3r7j8bbxrk-1920-80.jpg"
     },
     {
-      "title": "Best cheap PC controller deals",
-      "url": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-23T11:23:38+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/vQgUxrYBRzRRtQcfQmAXgB-1920-80.jpg"
+      "title": "Subnautica 2 is \"deeply uncomfortable\" on purpose, even if the horror comes naturally",
+      "url": "https://www.gamesradar.com/games/survival/subnautica-2-is-deeply-uncomfortable-on-purpose-even-if-the-horror-comes-naturally/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/snSY3ZBUYsuAjBvFVsXgzi-1920-80.jpg"
     },
     {
-      "title": "Gaming keyboard deals",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
+      "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+      "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-23T11:22:47+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/2cBbLSipHFpoD2P7uADYF3-1920-80.jpg"
+      "publishedAt": "2026-12-23T19:48:39+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZFZ3aYNCYqBPiexXcko4za-1920-80.jpg"
     },
     {
-      "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
-      "url": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
+      "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+      "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-23T11:00:59+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/kGjecZB4uMvRo35vYdUDRa-1920-80.jpg"
+      "publishedAt": "2026-12-23T18:29:09+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/XhzM96SBnwvZNqobaFNQVY-1920-80.jpg"
     },
     {
-      "title": "After Ace Combat 8, all I want is more time in the cockpit",
-      "url": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
+      "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
+      "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-23T11:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/UhELVxjR8vBTzz2CKL6zzm-1920-80.jpg"
+      "publishedAt": "2026-12-23T17:42:30+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/D9FjQch5XWEdvFGiaWZEPQ-1920-80.jpg"
+    },
+    {
+      "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
+      "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-23T17:23:59+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/igajSXiy2ZCVAo7VLQEyMU-1920-80.jpg"
     },
     {
       "title": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
@@ -62,13 +69,6 @@
       "source": "GamingOnLinux",
       "publishedAt": "2026-12-23T09:17:57+00:00",
       "image": null
-    },
-    {
-      "title": "GTA 6 is \"a once in a generation title,\" says Fable creator Peter Molyneux: \"I am blown away\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-23T00:49:47+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/N6rB5F3mBGz4tn4FbYbZkF-1920-80.jpg"
     },
     {
       "title": "Merry Christmas, Happy Holidays and Happy New Year from GamingOnLinux",
