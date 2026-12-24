@@ -1,12 +1,47 @@
 {
-  "updatedAt": "2026-12-24T06:11:21.307410+00:00",
+  "updatedAt": "2026-12-24T13:57:35.322524+00:00",
   "sources": [
     "GamesRadar+",
-    "PC Gamer",
-    "GamingOnLinux"
+    "GamingOnLinux",
+    "PC Gamer"
   ],
   "unavailableSources": [],
   "articles": [
+    {
+      "title": "Fable devs know some players \"just want to break s***\" so they built the RPG \"warts and all\"",
+      "url": "https://www.gamesradar.com/games/rpg/fable-devs-know-some-players-just-want-to-break-s-because-its-inherently-funny-so-they-built-the-rpg-warts-and-all/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-24T13:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/R2UMiWAN9Bi8eXjkMFBRM7-1920-80.jpg"
+    },
+    {
+      "title": "All the GTA 6 Christmas easter eggs to enjoy this holiday",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-24T12:05:38+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/jiS68EdkwM64muE9ybWJd4-1920-80.jpg"
+    },
+    {
+      "title": "6 board games like The Traitors for the ultimate cloak-and-dagger deception",
+      "url": "https://www.gamesradar.com/games/board-games/6-board-games-like-the-traitors-for-the-ultimate-cloak-and-dagger-deception/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-24T12:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/adFvh6M2TZyk6VEB2ArJgW-1920-80.jpg"
+    },
+    {
+      "title": "Valve is terrorising its own MOBA with game-breaking items",
+      "url": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-24T10:39:11+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/nmAGnfrTRf5HVE3CpfLu6C-1920-80.jpg"
+    },
+    {
+      "title": "Final Fantasy 7 Revelation lead is on his 51st playthrough of the JRPG before it's even out",
+      "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-director-is-now-on-his-51st-playthrough-of-the-jrpg-but-hes-only-completed-the-original-4-or-5-times/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-24T10:19:08+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/9WraauTXtvt6PyL8Xgn8ia-1920-80.jpg"
+    },
     {
       "title": "I’ve found these 35+ PC gaming deals on Amazon AU’s 2026 Boxing Day sale — save up to 59% off headsets, keyboards, monitors and more",
       "url": "https://www.pcgamer.com/hardware/ive-found-these-35-pc-gaming-deals-on-amazon-aus-2026-boxing-day-sale-save-up-to-59-percent-off-headsets-keyboards-monitors-and-more/",
@@ -22,46 +57,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/e3yvzTeUPzKt7mLYa2G5DE-1920-80.jpg"
     },
     {
-      "title": "Jurassic Park: Survival \"has to blow people away,\" says Saber boss, but \"it's taken a long time\"",
-      "url": "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-24T00:39:44+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/s4Xq7XZ4GZfGiq3CedVTBJ-1920-80.png"
-    },
-    {
       "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
       "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
       "source": "PC Gamer",
       "publishedAt": "2026-12-23T23:59:30+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/ow87x43UfLhj9G4EbyBbGZ-1920-80.jpg"
-    },
-    {
-      "title": "Survival games are in their \"third generation,\" Palworld lead says, predicting \"soft-MMO\" co-op wave",
-      "url": "https://www.gamesradar.com/games/survival/survival-games-are-in-their-third-generation-palworld-lead-says-and-games-like-light-no-fire-could-head-a-soft-mmo-co-op-wave/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-23T22:38:05+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/4RsG2jnuEHkDATLMFKwYQW-1920-80.jpg"
-    },
-    {
-      "title": "Steam review study finds players reject gen AI that misses \"what players need\"",
-      "url": "https://www.gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-23T21:24:05+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/e9BjePmSgrZEco3CobRWCU-1920-80.jpg"
-    },
-    {
-      "title": "How is Capcom releasing so many hit games? Pragmata producer shares one secret weapon",
-      "url": "https://www.gamesradar.com/games/action/how-is-capcom-releasing-so-many-hit-games-pragmata-producer-says-one-secret-weapon-is-one-of-the-most-underrated-parts-of-game-dev/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-23T21:14:27+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/JChzaEzwGCxm3r7j8bbxrk-1920-80.jpg"
-    },
-    {
-      "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
-      "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-23T19:48:39+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/ZFZ3aYNCYqBPiexXcko4za-1920-80.jpg"
     },
     {
       "title": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
