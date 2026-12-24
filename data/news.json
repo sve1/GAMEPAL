@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:00:18.560246+00:00",
+  "updatedAt": "2026-12-24T06:11:21.307410+00:00",
   "sources": [
     "GamesRadar+",
     "PC Gamer",
@@ -7,6 +7,34 @@
   ],
   "unavailableSources": [],
   "articles": [
+    {
+      "title": "I’ve found these 35+ PC gaming deals on Amazon AU’s 2026 Boxing Day sale — save up to 59% off headsets, keyboards, monitors and more",
+      "url": "https://www.pcgamer.com/hardware/ive-found-these-35-pc-gaming-deals-on-amazon-aus-2026-boxing-day-sale-save-up-to-59-percent-off-headsets-keyboards-monitors-and-more/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-24T02:10:47+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/FrXJGhRV8MJ3hF8o7JPrYi-1920-80.jpg"
+    },
+    {
+      "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
+      "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-24T01:58:48+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/e3yvzTeUPzKt7mLYa2G5DE-1920-80.jpg"
+    },
+    {
+      "title": "Jurassic Park: Survival \"has to blow people away,\" says Saber boss, but \"it's taken a long time\"",
+      "url": "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-24T00:39:44+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/s4Xq7XZ4GZfGiq3CedVTBJ-1920-80.png"
+    },
+    {
+      "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
+      "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-23T23:59:30+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/ow87x43UfLhj9G4EbyBbGZ-1920-80.jpg"
+    },
     {
       "title": "Survival games are in their \"third generation,\" Palworld lead says, predicting \"soft-MMO\" co-op wave",
       "url": "https://www.gamesradar.com/games/survival/survival-games-are-in-their-third-generation-palworld-lead-says-and-games-like-light-no-fire-could-head-a-soft-mmo-co-op-wave/",
@@ -29,39 +57,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/JChzaEzwGCxm3r7j8bbxrk-1920-80.jpg"
     },
     {
-      "title": "Subnautica 2 is \"deeply uncomfortable\" on purpose, even if the horror comes naturally",
-      "url": "https://www.gamesradar.com/games/survival/subnautica-2-is-deeply-uncomfortable-on-purpose-even-if-the-horror-comes-naturally/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-23T21:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/snSY3ZBUYsuAjBvFVsXgzi-1920-80.jpg"
-    },
-    {
       "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
       "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
       "source": "PC Gamer",
       "publishedAt": "2026-12-23T19:48:39+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/ZFZ3aYNCYqBPiexXcko4za-1920-80.jpg"
-    },
-    {
-      "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
-      "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-23T18:29:09+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/XhzM96SBnwvZNqobaFNQVY-1920-80.jpg"
-    },
-    {
-      "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
-      "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-23T17:42:30+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/D9FjQch5XWEdvFGiaWZEPQ-1920-80.jpg"
-    },
-    {
-      "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
-      "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-23T17:23:59+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/igajSXiy2ZCVAo7VLQEyMU-1920-80.jpg"
     },
     {
       "title": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
