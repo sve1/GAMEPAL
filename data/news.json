@@ -1,12 +1,19 @@
 {
-  "updatedAt": "2026-12-25T06:07:34.385103+00:00",
+  "updatedAt": "2026-12-25T13:53:11.195707+00:00",
   "sources": [
+    "GamingOnLinux",
     "GamesRadar+",
-    "PC Gamer",
-    "GamingOnLinux"
+    "PC Gamer"
   ],
   "unavailableSources": [],
   "articles": [
+    {
+      "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
+      "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-25T12:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/6vmtptbUDX3dUWZGDcb2da-1920-80.png"
+    },
     {
       "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
       "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
@@ -43,13 +50,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/9U6wwgh69jZ5gviLwBWYzU-1920-80.jpg"
     },
     {
-      "title": "Fortnite players get another $48 million in refunds from the US government",
-      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-24T19:33:04+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/wovx5y8i2dkyKRYRYwnggZ-1920-80.jpg"
-    },
-    {
       "title": "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites/",
       "source": "GamesRadar+",
@@ -57,11 +57,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/2DieKQqcS5yobuLfWXm93e-1920-80.jpg"
     },
     {
-      "title": "GTA San Andreas technical director: \"We were just trying to stay ahead of the pack\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/quote-of-the-day-from-gta-san-andreas-technical-director-we-were-just-trying-to-stay-ahead-of-the-pack/",
+      "title": "\"The genre shifted, but the ambition didn't\": Crimson Desert's MMORPG to \"everything game\" evolution",
+      "url": "https://www.gamesradar.com/games/action-rpg/the-genre-shifted-but-the-ambition-didnt-how-crimson-desert-evolved-from-mmorpg-prequel-to-award-winning-everything-game/",
       "source": "GamesRadar+",
       "publishedAt": "2026-12-24T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/JztZWsGXcwVZkUnRMdgT2V-1920-80.jpg"
+      "image": "https://cdn.mos.cms.futurecdn.net/4itQTAtVuUCAueUDwXzZHc-1920-80.jpg"
     },
     {
       "title": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
