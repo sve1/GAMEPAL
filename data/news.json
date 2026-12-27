@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:50:23.511023+00:00",
+  "updatedAt": "2026-12-27T13:24:40.289623+00:00",
   "sources": [
     "GamesRadar+",
     "GamingOnLinux"
@@ -8,6 +8,13 @@
     "PC Gamer"
   ],
   "articles": [
+    {
+      "title": "Everyone who sees my gaming setup asks what this strange keypad is, so let me tell you",
+      "url": "https://www.gamesradar.com/hardware/gaming-controllers/will-it-hurt-me-everyone-who-sees-my-gaming-setup-asks-what-this-strange-keypad-is-so-let-me-tell-you-why-its-my-favorite-gaming-peripheral/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-27T11:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/a43NdrnBmRSBwUneL5o8MD-1920-80.jpg"
+    },
     {
       "title": "Clive Barker's Hellraiser: Revival has revived my love of horror",
       "url": "https://www.gamesradar.com/games/survival-horror/clive-barkers-hellraiser-revival-has-revived-my-love-of-horror/",
@@ -28,13 +35,6 @@
       "source": "GamesRadar+",
       "publishedAt": "2026-12-26T17:00:00+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/STwJ4Uwt5q6Ra52GeeQJ7T-1920-80.jpg"
-    },
-    {
-      "title": "Final Fantasy 7 Revelation's ending resolves \"one mystery\" the original JRPG left hanging",
-      "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelations-ending-resolves-one-mystery-the-original-jrpg-left-hanging-lead-says/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-26T15:14:22+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/u4VJrdiLWTwGdLq4vS9STK-1920-80.jpg"
     },
     {
       "title": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
