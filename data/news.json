@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-28T06:43:17.179290+00:00",
+  "updatedAt": "2026-12-28T22:31:15.334748+00:00",
   "sources": [
-    "GamingOnLinux",
-    "GamesRadar+"
+    "GamesRadar+",
+    "GamingOnLinux"
   ],
   "unavailableSources": [
     "PC Gamer"
   ],
   "articles": [
     {
-      "title": "Exploring all Avenues: Metroidvanias thrive on mystery and discovery, but what does the genre have left to reveal?",
-      "url": "https://www.gamesradar.com/games/exploring-all-avenues-metroidvanias-thrive-on-mystery-and-discovery-but-what-does-the-genre-have-left-to-reveal/",
+      "title": "Lego Batman: Legacy of the Dark Knight is a \"definitive story\" made possible by a love of the material",
+      "url": "https://www.gamesradar.com/games/action/lego-batman-legacy-of-the-dark-knight-is-a-definitive-story-only-made-possible-by-a-love-of-the-source-material-we-pour-our-hearts-into-it/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-27T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/YfuZSPN4gmBPzgLWZNiCCo-1920-80.jpg"
+      "publishedAt": "2026-12-28T21:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/C43H86tVebR48AVuHCTfF5-1920-80.jpg"
     },
     {
-      "title": "Beast of Reincarnation is a \"reflection of the very philosophy that lies at the core of the studio\"",
-      "url": "https://www.gamesradar.com/games/action-rpg/beast-of-reincarnation-might-look-different-from-other-game-freak-games-but-its-a-reflection-of-the-very-philosophy-that-lies-at-the-core-of-the-studio/",
+      "title": "KOTOR 2 lead calls the Star Wars RPG's release \"miserable\" because it was \"an unfinished product\"",
+      "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-disregards-lucasfilm-praise-because-releasing-an-unfinished-product-that-makes-a-lot-of-money-is-not-a-victory/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-27T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/QQ2XbBHZoh9mRVg6WHFzcR-1920-80.jpg"
+      "publishedAt": "2026-12-28T18:31:26+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/oXibprctK9fWzfk6AWzE8W-1920-80.jpg"
     },
     {
-      "title": "Sony's latest PS5 headset has a feature I've never seen in a sub-$100 device before, but it's about time it got cheaper",
-      "url": "https://www.gamesradar.com/hardware/headsets-headphones/sonys-latest-ps5-headset-has-a-feature-ive-never-seen-in-a-sub-usd100-device-before-but-its-about-time-it-got-cheaper/",
+      "title": "In a year full of roguelike deckbuilders, Slay the Spire 2 is the only one that has the sauce",
+      "url": "https://www.gamesradar.com/games/roguelike/in-a-year-full-of-roguelike-deckbuilders-slay-the-spire-2-is-the-only-one-that-has-the-sauce/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-27T17:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/eJeWMqRF8rifgofkBMh686-1920-80.jpg"
+      "publishedAt": "2026-12-28T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/ePc9o7pHwVYZCEqdsmqUk4-1920-80.jpg"
     },
     {
-      "title": "Ex-PlayStation boss wants Xbox to get \"its mojo back\" because the competition will be good for Sony",
-      "url": "https://www.gamesradar.com/platforms/xbox-series-x/ex-playstation-boss-wants-xbox-to-get-its-mojo-back-because-the-competition-will-be-good-for-sony-that-will-make-both-of-them-stronger/",
+      "title": "Stellar Blade and Dispatch Switch 2 publisher says \"We actually never considered the Game-Key Card\"",
+      "url": "https://www.gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card/",
       "source": "GamesRadar+",
-      "publishedAt": "2026-12-27T16:06:01+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/RKDGUuF44k94Zony2NSYha-1920-80.jpg"
+      "publishedAt": "2026-12-28T17:53:06+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/bgbXVXoE9BhR5RFgv7ZGmB-1920-80.jpg"
     },
     {
       "title": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
