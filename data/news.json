@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-27T22:20:09.738616+00:00",
+  "updatedAt": "2026-12-28T06:43:17.179290+00:00",
   "sources": [
-    "GamesRadar+",
-    "GamingOnLinux"
+    "GamingOnLinux",
+    "GamesRadar+"
   ],
   "unavailableSources": [
     "PC Gamer"
   ],
   "articles": [
     {
-      "title": "Beast of Reincarnation is a \"reflection of the very philosophy that lies at the core of the studio\"",
-      "url": "https://www.gamesradar.com/games/action-rpg/beast-of-reincarnation-might-look-different-from-other-game-freak-games-but-its-a-reflection-of-the-very-philosophy-that-lies-at-the-core-of-the-studio/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-27T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/QQ2XbBHZoh9mRVg6WHFzcR-1920-80.jpg"
-    },
-    {
       "title": "Exploring all Avenues: Metroidvanias thrive on mystery and discovery, but what does the genre have left to reveal?",
       "url": "https://www.gamesradar.com/games/exploring-all-avenues-metroidvanias-thrive-on-mystery-and-discovery-but-what-does-the-genre-have-left-to-reveal/",
       "source": "GamesRadar+",
       "publishedAt": "2026-12-27T18:00:00+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/YfuZSPN4gmBPzgLWZNiCCo-1920-80.jpg"
+    },
+    {
+      "title": "Beast of Reincarnation is a \"reflection of the very philosophy that lies at the core of the studio\"",
+      "url": "https://www.gamesradar.com/games/action-rpg/beast-of-reincarnation-might-look-different-from-other-game-freak-games-but-its-a-reflection-of-the-very-philosophy-that-lies-at-the-core-of-the-studio/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-27T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/QQ2XbBHZoh9mRVg6WHFzcR-1920-80.jpg"
     },
     {
       "title": "Sony's latest PS5 headset has a feature I've never seen in a sub-$100 device before, but it's about time it got cheaper",
