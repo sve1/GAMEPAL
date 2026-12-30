@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-29T20:00:05.214280+00:00",
+  "updatedAt": "2026-12-30T06:35:34.528382+00:00",
   "sources": [
-    "GamesRadar+",
-    "GamingOnLinux"
+    "GamingOnLinux",
+    "GamesRadar+"
   ],
   "unavailableSources": [
     "PC Gamer"
   ],
   "articles": [
+    {
+      "title": "Why Big Walk is called Big Walk: \"It felt perfectly stupid\"",
+      "url": "https://www.gamesradar.com/games/co-op/why-big-walk-is-called-big-walk-it-felt-perfectly-stupid/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-29T21:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/BiRay6PVGYytGo7dSW5NkM-1920-80.jpg"
+    },
     {
       "title": "Clair Obscur shows the power of \"a lower budget but with high creativity,\" says ex-PlayStation boss",
       "url": "https://www.gamesradar.com/games/rpg/clair-obscur-expedition-33-shows-what-games-can-do-with-a-lower-budget-but-with-high-creativity-says-ex-playstation-boss/",
@@ -28,13 +35,6 @@
       "source": "GamesRadar+",
       "publishedAt": "2026-12-29T18:00:00+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/aMqyvVpDnybLMvVqLnxbKi-1920-80.jpg"
-    },
-    {
-      "title": "Rockstar hired someone to campaign \"against\" GTA 1 in the UK, which gave it \"a good boost,\" dev says",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/for-gta-1-rockstar-hired-someone-to-campaign-against-the-game-in-the-uk-which-gave-it-a-good-boost-once-the-parliament-started-talking-about-it/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-29T17:30:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/EZqR7drY79nMCegVAMzfqk-1920-80.jpg"
     },
     {
       "title": "Ludusavi can now automatically back up your saves when you quit a game, plus better Wine support",
