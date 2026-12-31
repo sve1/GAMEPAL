@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:36:40.615614+00:00",
+  "updatedAt": "2026-12-31T06:29:15.282081+00:00",
   "sources": [
     "GamingOnLinux",
     "GamesRadar+",
@@ -7,6 +7,34 @@
   ],
   "unavailableSources": [],
   "articles": [
+    {
+      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-31T03:06:04+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1920-80.jpg"
+    },
+    {
+      "title": "Ex-Rockstar dev didn't feel \"any pressure\" with GTA 4 because 3 had already been so successful",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/ex-rockstar-dev-didnt-feel-any-pressure-with-gta-4-because-the-studio-had-already-made-a-successful-game-with-3-if-you-already-got-two-gold-medals-at-the-olympics-the-third-one-is-less-important/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-30T23:48:50+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/eE7nfdwpEj5wavM9kwPfCF-1920-80.jpg"
+    },
+    {
+      "title": "Final Fantasy 7 was almost remade years ago, but the lead was \"effectively a 1-person team\"",
+      "url": "https://www.gamesradar.com/games/final-fantasy/square-enix-tried-remaking-final-fantasy-7-years-before-the-current-trilogy-came-to-fruition-but-one-of-its-leads-was-effectively-a-1-person-team-i-hoped-i-could-somehow-get-it-moving/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-30T23:20:14+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/KhFyVGEHFhxtgDipr6T2eK-1920-80.jpg"
+    },
+    {
+      "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-30T23:15:21+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/DRAvip4buV4DMD7biWSmJ6-1920-80.jpg"
+    },
     {
       "title": "GTA 6 is \"a smart game that assumes its players are smart,\" veteran dev says",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/its-one-thing-to-spend-a-lot-of-money-its-another-thing-to-spend-it-this-well-gta-6-is-a-smart-game-that-assumes-its-players-are-smart-veteran-dev-says/",
@@ -20,20 +48,6 @@
       "source": "GamesRadar+",
       "publishedAt": "2026-12-30T18:00:00+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/7bgQobLHp94XCop2GHBdpf-1920-80.jpg"
-    },
-    {
-      "title": "\"Making comics helped me to set my priorities,\" says the dev behind my favorite gaming narrative this year",
-      "url": "https://www.gamesradar.com/games/adventure/making-comics-helped-me-to-set-my-priorities-says-the-dev-behind-my-favorite-gaming-narrative-this-year/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-30T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/5QB2J6pBZpcDWSi9ggdtr7-1920-80.jpg"
-    },
-    {
-      "title": "From GTA to The Witcher, devs explain what the next generation of NPCs will offer us",
-      "url": "https://www.gamesradar.com/games/from-gta-to-the-witcher-devs-explain-what-the-next-generation-of-npcs-will-offer-us-and-how-they-got-here/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-30T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/CRPzTMRsY7XfzRvaEi5jSE-1920-80.jpg"
     },
     {
       "title": "Here's the most played SteamVR games of 2026",
@@ -71,25 +85,11 @@
       "image": null
     },
     {
-      "title": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
-      "url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-30T16:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/6frSp3frg4t6zCS6t3e3aA-1920-80.jpg"
-    },
-    {
       "title": "Electronic Arts and Sony both now use user data to help train AI",
       "url": "https://www.gamingonlinux.com/2026/12/electronic-arts-and-sony-both-now-use-user-data-to-help-train-ai/",
       "source": "GamingOnLinux",
       "publishedAt": "2026-12-30T15:39:54+00:00",
       "image": null
-    },
-    {
-      "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
-      "url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-30T15:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/pLCynfucyUhiHmHnvgNT7a-1920-80.png"
     }
   ]
 }
