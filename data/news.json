@@ -1,95 +1,95 @@
 {
-  "updatedAt": "2026-12-31T06:29:15.282081+00:00",
+  "updatedAt": "2026-12-31T19:53:39.735448+00:00",
   "sources": [
-    "GamingOnLinux",
     "GamesRadar+",
+    "GamingOnLinux",
     "PC Gamer"
   ],
   "unavailableSources": [],
   "articles": [
+    {
+      "title": "Final Fantasy 7 lead \"really worried\" it wouldn't sell, then it sold 2 million copies at launch",
+      "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-lead-really-worried-the-iconic-jrpg-wouldnt-sell-before-it-launched-and-immediately-sold-2-million-copies/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-31T18:30:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/wsPpD8ny9Esk7MfbVhXoYe-1920-80.jpg"
+    },
+    {
+      "title": "Procedural Generation: The curous case of the detective game boom",
+      "url": "https://www.gamesradar.com/games/procedural-generation-the-curous-case-of-the-detective-game-boom/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-31T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/maa9qokG8PAaw5McUdzoDh-1920-80.jpg"
+    },
+    {
+      "title": "Doom's John Romero: \"Our goal was to just destroy the previous game we made\"",
+      "url": "https://www.gamesradar.com/games/fps/quote-of-the-day-from-john-romero-our-goal-was-to-just-destroy-the-previous-game-we-made/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-31T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/m5FBhkfAvBrHhBQDdAHrzE-1920-80.jpg"
+    },
+    {
+      "title": "Resident Evil Requiem is still a winner of 2026 in my eyes, and it doesn't need physical trophies to prove it",
+      "url": "https://www.gamesradar.com/games/resident-evil/resident-evil-requiem-is-still-a-winner-of-2026-in-my-eyes-and-it-doesnt-need-physical-trophies-to-prove-it/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-31T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/56NjNR2M5hBJjgsTvEuUfd-1920-80.jpg"
+    },
+    {
+      "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
+      "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-31T17:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/SZsaZrupAFLJZRSMu8Ado6-1920-80.jpg"
+    },
+    {
+      "title": "FNA dev Ethan Lee gets a whole bunch of Linux games ready for Steam Frame",
+      "url": "https://www.gamingonlinux.com/2026/12/fna-dev-ethan-lee-gets-a-whole-bunch-of-linux-games-ready-for-steam-frame/",
+      "source": "GamingOnLinux",
+      "publishedAt": "2026-12-31T15:55:48+00:00",
+      "image": null
+    },
+    {
+      "title": "Grab some quality picks with the Build your own New Year Bundle (2027) from Fanatical",
+      "url": "https://www.gamingonlinux.com/2026/12/grab-some-quality-picks-with-the-build-your-own-new-year-bundle-2027-from-fanatical/",
+      "source": "GamingOnLinux",
+      "publishedAt": "2026-12-31T15:20:49+00:00",
+      "image": null
+    },
+    {
+      "title": "Lily Land looks like a real sweet and cozy upcoming idle farming management game",
+      "url": "https://www.gamingonlinux.com/2026/12/lily-land-looks-like-a-real-sweet-and-cozy-upcoming-idle-farming-management-game/",
+      "source": "GamingOnLinux",
+      "publishedAt": "2026-12-31T15:05:12+00:00",
+      "image": null
+    },
+    {
+      "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
+      "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-31T14:55:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/x6EatFWmjAmi5DqFQcQDQG-1920-80.jpg"
+    },
+    {
+      "title": "Viral crazy incremental FPS 'ZOMBILLIONAIRE' set to arrive January 20, 2027",
+      "url": "https://www.gamingonlinux.com/2026/12/viral-crazy-incremental-fps-zombillionaire-set-to-arrive-january-20-2027/",
+      "source": "GamingOnLinux",
+      "publishedAt": "2026-12-31T14:50:21+00:00",
+      "image": null
+    },
+    {
+      "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
+      "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-31T12:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/cX9d7gHsx6BYt22XpFqbMA-1920-80.png"
+    },
     {
       "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
       "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
       "source": "PC Gamer",
       "publishedAt": "2026-12-31T03:06:04+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1920-80.jpg"
-    },
-    {
-      "title": "Ex-Rockstar dev didn't feel \"any pressure\" with GTA 4 because 3 had already been so successful",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/ex-rockstar-dev-didnt-feel-any-pressure-with-gta-4-because-the-studio-had-already-made-a-successful-game-with-3-if-you-already-got-two-gold-medals-at-the-olympics-the-third-one-is-less-important/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-30T23:48:50+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/eE7nfdwpEj5wavM9kwPfCF-1920-80.jpg"
-    },
-    {
-      "title": "Final Fantasy 7 was almost remade years ago, but the lead was \"effectively a 1-person team\"",
-      "url": "https://www.gamesradar.com/games/final-fantasy/square-enix-tried-remaking-final-fantasy-7-years-before-the-current-trilogy-came-to-fruition-but-one-of-its-leads-was-effectively-a-1-person-team-i-hoped-i-could-somehow-get-it-moving/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-30T23:20:14+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/KhFyVGEHFhxtgDipr6T2eK-1920-80.jpg"
-    },
-    {
-      "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-30T23:15:21+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/DRAvip4buV4DMD7biWSmJ6-1920-80.jpg"
-    },
-    {
-      "title": "GTA 6 is \"a smart game that assumes its players are smart,\" veteran dev says",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/its-one-thing-to-spend-a-lot-of-money-its-another-thing-to-spend-it-this-well-gta-6-is-a-smart-game-that-assumes-its-players-are-smart-veteran-dev-says/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-30T18:11:03+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg"
-    },
-    {
-      "title": "Peter Molyneux: \"One person travelled all the way from Italy to work on Black & White",
-      "url": "https://www.gamesradar.com/games/quote-of-the-day-from-peter-molyneux-one-person-travelled-all-the-way-from-italy-to-work-on-black-and-white-he-just-sat-outside-for-two-days-in-the-rain/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-30T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/7bgQobLHp94XCop2GHBdpf-1920-80.jpg"
-    },
-    {
-      "title": "Here's the most played SteamVR games of 2026",
-      "url": "https://www.gamingonlinux.com/2026/12/heres-the-most-played-steamvr-games-of-2026/",
-      "source": "GamingOnLinux",
-      "publishedAt": "2026-12-30T17:31:01+00:00",
-      "image": null
-    },
-    {
-      "title": "My favorite game of 2026 looks like it comes from 1996",
-      "url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-30T16:19:33+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/bRUKskq9RYLMKs876Vo7Cg-1920-80.jpg"
-    },
-    {
-      "title": "The definition of a PC is changing, and I don't mind",
-      "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-30T16:19:01+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/igBtr3u3sJwekoRA2kuqRE-1920-80.png"
-    },
-    {
-      "title": "SteamVR Base Stations will live on thanks to Bigscreen",
-      "url": "https://www.gamingonlinux.com/2026/12/steamvr-base-stations-will-live-on-thanks-to-bigscreen/",
-      "source": "GamingOnLinux",
-      "publishedAt": "2026-12-30T16:17:13+00:00",
-      "image": null
-    },
-    {
-      "title": "Thick As Thieves from OtherSide Entertainment goes open source",
-      "url": "https://www.gamingonlinux.com/2026/12/thick-as-thieves-from-otherside-entertainment-goes-open-source/",
-      "source": "GamingOnLinux",
-      "publishedAt": "2026-12-30T16:06:10+00:00",
-      "image": null
-    },
-    {
-      "title": "Electronic Arts and Sony both now use user data to help train AI",
-      "url": "https://www.gamingonlinux.com/2026/12/electronic-arts-and-sony-both-now-use-user-data-to-help-train-ai/",
-      "source": "GamingOnLinux",
-      "publishedAt": "2026-12-30T15:39:54+00:00",
-      "image": null
     }
   ]
 }
