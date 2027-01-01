@@ -1,18 +1,60 @@
 {
-  "updatedAt": "2027-01-01T06:59:30.043049+00:00",
+  "updatedAt": "2027-01-01T19:55:15.207483+00:00",
   "sources": [
-    "GamingOnLinux",
     "GamesRadar+",
+    "GamingOnLinux",
     "PC Gamer"
   ],
   "unavailableSources": [],
   "articles": [
     {
-      "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
-      "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+      "title": "Dying is an inevitable part of games - but when it happens so often, how can devs make it have an impact?",
+      "url": "https://www.gamesradar.com/games/the-meaning-of-death-dying-is-an-inevitable-part-of-games-but-when-it-happens-so-often-how-can-devs-make-it-have-an-impact/",
+      "source": "GamesRadar+",
+      "publishedAt": "2027-01-01T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/GjWic9pVQCHdEP49ueLSya-1920-80.jpg"
+    },
+    {
+      "title": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
+      "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
       "source": "PC Gamer",
-      "publishedAt": "2026-12-31T22:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/8BdvTPxYvGd7YKphB5fPDB-1920-80.jpg"
+      "publishedAt": "2027-01-01T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/7ppznTWShN7JvCshMWCZ4G-1920-80.jpg"
+    },
+    {
+      "title": "It's happening! Skyblivion finally has a release date",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+      "source": "PC Gamer",
+      "publishedAt": "2027-01-01T17:50:25+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/faqUvjRi9B8N4ZNshXGQ7o-1920-80.jpg"
+    },
+    {
+      "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
+      "url": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
+      "source": "PC Gamer",
+      "publishedAt": "2027-01-01T15:57:33+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/aCn6GEeP9i6YWCxnXTRRcG-1920-80.jpg"
+    },
+    {
+      "title": "The cozy game launches in January are bringing all the flavors of simulation from godly prophecies to animal villages",
+      "url": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+      "source": "PC Gamer",
+      "publishedAt": "2027-01-01T15:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/D9EWzuXeFckn2c45DkaLpW-1920-80.jpg"
+    },
+    {
+      "title": "Legend of Zelda Nintendo Switch 2 stock is on its way this month, here's where to buy the special edition handheld",
+      "url": "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/",
+      "source": "GamesRadar+",
+      "publishedAt": "2027-01-01T13:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/Fz2G4PcYpzjRx5J6YodDGb-1920-80.jpg"
+    },
+    {
+      "title": "Creative XF1 review: \"A studio-looking speaker but at half the price and size\"",
+      "url": "https://www.gamesradar.com/hardware/desktop-pc/creative-xf1-review/",
+      "source": "GamesRadar+",
+      "publishedAt": "2027-01-01T11:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/qUhubcXYnzP426FhCuKMJF-1920-80.jpg"
     },
     {
       "title": "Ace Combat 8: Wings of Theve succeeds, in part, because it sticks to \"three basic concepts\" that are \"vital to the series\"",
@@ -20,41 +62,6 @@
       "source": "GamesRadar+",
       "publishedAt": "2026-12-31T21:00:00+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/hxqhFhnvvBAqP5dtJLhzQC-1920-80.jpg"
-    },
-    {
-      "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
-      "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-31T20:43:37+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/jmCS9j6pR7FX2n63Ys63QF-1920-80.jpg"
-    },
-    {
-      "title": "Final Fantasy 7 lead \"really worried\" it wouldn't sell, then it sold 2 million copies at launch",
-      "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-lead-really-worried-the-iconic-jrpg-wouldnt-sell-before-it-launched-and-immediately-sold-2-million-copies/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-31T18:30:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/wsPpD8ny9Esk7MfbVhXoYe-1920-80.jpg"
-    },
-    {
-      "title": "Procedural Generation: The curous case of the detective game boom",
-      "url": "https://www.gamesradar.com/games/procedural-generation-the-curous-case-of-the-detective-game-boom/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-31T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/maa9qokG8PAaw5McUdzoDh-1920-80.jpg"
-    },
-    {
-      "title": "Doom's John Romero: \"Our goal was to just destroy the previous game we made\"",
-      "url": "https://www.gamesradar.com/games/fps/quote-of-the-day-from-john-romero-our-goal-was-to-just-destroy-the-previous-game-we-made/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-31T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/m5FBhkfAvBrHhBQDdAHrzE-1920-80.jpg"
-    },
-    {
-      "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
-      "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-31T17:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/SZsaZrupAFLJZRSMu8Ado6-1920-80.jpg"
     },
     {
       "title": "FNA dev Ethan Lee gets a whole bunch of Linux games ready for Steam Frame",
@@ -76,13 +83,6 @@
       "source": "GamingOnLinux",
       "publishedAt": "2026-12-31T15:05:12+00:00",
       "image": null
-    },
-    {
-      "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
-      "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-31T14:55:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/x6EatFWmjAmi5DqFQcQDQG-1920-80.jpg"
     },
     {
       "title": "Viral crazy incremental FPS 'ZOMBILLIONAIRE' set to arrive January 20, 2027",
