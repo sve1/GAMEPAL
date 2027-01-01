@@ -1,12 +1,33 @@
 {
-  "updatedAt": "2026-12-31T19:53:39.735448+00:00",
+  "updatedAt": "2027-01-01T06:59:30.043049+00:00",
   "sources": [
-    "GamesRadar+",
     "GamingOnLinux",
+    "GamesRadar+",
     "PC Gamer"
   ],
   "unavailableSources": [],
   "articles": [
+    {
+      "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+      "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-31T22:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/8BdvTPxYvGd7YKphB5fPDB-1920-80.jpg"
+    },
+    {
+      "title": "Ace Combat 8: Wings of Theve succeeds, in part, because it sticks to \"three basic concepts\" that are \"vital to the series\"",
+      "url": "https://www.gamesradar.com/games/action/ace-combat-8-wings-of-theve-succeeds-in-part-because-it-sticks-to-three-basic-concepts-that-are-vital-to-the-series/",
+      "source": "GamesRadar+",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/hxqhFhnvvBAqP5dtJLhzQC-1920-80.jpg"
+    },
+    {
+      "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-31T20:43:37+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/jmCS9j6pR7FX2n63Ys63QF-1920-80.jpg"
+    },
     {
       "title": "Final Fantasy 7 lead \"really worried\" it wouldn't sell, then it sold 2 million copies at launch",
       "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-lead-really-worried-the-iconic-jrpg-wouldnt-sell-before-it-launched-and-immediately-sold-2-million-copies/",
@@ -27,13 +48,6 @@
       "source": "GamesRadar+",
       "publishedAt": "2026-12-31T18:00:00+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/m5FBhkfAvBrHhBQDdAHrzE-1920-80.jpg"
-    },
-    {
-      "title": "Resident Evil Requiem is still a winner of 2026 in my eyes, and it doesn't need physical trophies to prove it",
-      "url": "https://www.gamesradar.com/games/resident-evil/resident-evil-requiem-is-still-a-winner-of-2026-in-my-eyes-and-it-doesnt-need-physical-trophies-to-prove-it/",
-      "source": "GamesRadar+",
-      "publishedAt": "2026-12-31T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/56NjNR2M5hBJjgsTvEuUfd-1920-80.jpg"
     },
     {
       "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
@@ -76,20 +90,6 @@
       "source": "GamingOnLinux",
       "publishedAt": "2026-12-31T14:50:21+00:00",
       "image": null
-    },
-    {
-      "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
-      "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-31T12:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/cX9d7gHsx6BYt22XpFqbMA-1920-80.png"
-    },
-    {
-      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
-      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-31T03:06:04+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1920-80.jpg"
     }
   ]
 }
