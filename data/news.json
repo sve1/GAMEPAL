@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2027-01-01T19:55:15.207483+00:00",
+  "updatedAt": "2027-01-02T06:27:43.987704+00:00",
   "sources": [
+    "PC Gamer",
     "GamesRadar+",
-    "GamingOnLinux",
-    "PC Gamer"
+    "GamingOnLinux"
   ],
   "unavailableSources": [],
   "articles": [
-    {
-      "title": "Dying is an inevitable part of games - but when it happens so often, how can devs make it have an impact?",
-      "url": "https://www.gamesradar.com/games/the-meaning-of-death-dying-is-an-inevitable-part-of-games-but-when-it-happens-so-often-how-can-devs-make-it-have-an-impact/",
-      "source": "GamesRadar+",
-      "publishedAt": "2027-01-01T18:00:00+00:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/GjWic9pVQCHdEP49ueLSya-1920-80.jpg"
-    },
     {
       "title": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
       "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
       "source": "PC Gamer",
       "publishedAt": "2027-01-01T18:00:00+00:00",
       "image": "https://cdn.mos.cms.futurecdn.net/7ppznTWShN7JvCshMWCZ4G-1920-80.jpg"
+    },
+    {
+      "title": "Dying is an inevitable part of games - but when it happens so often, how can devs make it have an impact?",
+      "url": "https://www.gamesradar.com/games/the-meaning-of-death-dying-is-an-inevitable-part-of-games-but-when-it-happens-so-often-how-can-devs-make-it-have-an-impact/",
+      "source": "GamesRadar+",
+      "publishedAt": "2027-01-01T18:00:00+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/GjWic9pVQCHdEP49ueLSya-1920-80.jpg"
     },
     {
       "title": "It's happening! Skyblivion finally has a release date",
